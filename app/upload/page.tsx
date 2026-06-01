@@ -117,7 +117,7 @@ export default function UploadPage() {
           {[
             'Acesse o sistema GED do projeto',
             'Vá em Relatórios → Planilha de Documentos',
-            `Filtre pelo projeto: ${activeProject.obra || activeProject.name}`,
+            `Filtre pelo projeto: ${activeProject.name}`,
             'Exporte em formato .xls ou .xlsx',
             'Faça o upload acima',
           ].map((step, i) => (

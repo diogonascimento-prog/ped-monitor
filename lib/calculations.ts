@@ -12,24 +12,20 @@ export function calcularStatus(doc: DocumentoExport | undefined): StatusFinal {
   if (sit === 'Conforme com Comentários') return 'Aprovado c/ Coment.'
   if (sit === 'Não conforme' || sit === 'Devolvido') return 'Reprovado'
 
-  if (
-    etapa === 'Em análise' ||
-    etapa === 'Em análise pela concessionária' ||
-    etapa === 'Aguardando envio para análise'
-  ) return 'Em Análise'
+  if (['Em análise', 'Em análise pela concessionária', 'Aguardando envio para análise'].includes(etapa))
+    return 'Em Análise'
 
-  if (
-    etapa === 'Em revisão' ||
-    etapa === 'Em rascunho' ||
-    etapa === 'Aguardando nova versão'
-  ) return 'Em Revisão'
+  if (['Em revisão', 'Em rascunho', 'Aguardando nova versão'].includes(etapa))
+    return 'Em Revisão'
 
   if (etapa === 'Cancelado' || sit === 'Cancelado') return 'Cancelado'
-
-  // Default for "Em execução" or "Arquivado" without a clear situation
   if (etapa === 'Em execução' || etapa === 'Arquivado') return 'Em Revisão'
 
   return 'Não Emitido'
+}
+
+export function isAprovado(status: StatusFinal): boolean {
+  return status === 'Aprovado' || status === 'Liberado' || status === 'Aprovado c/ Coment.'
 }
 
 export function mergeDocumentos(
@@ -40,38 +36,21 @@ export function mergeDocumentos(
   const hoje = new Date()
   hoje.setHours(0, 0, 0, 0)
 
-  return baseFixa.map((base) => {
+  return baseFixa.map(base => {
     const exp = ultimasRevisoes.get(base.codigoEngie)
     const statusFinal = calcularStatus(exp)
-    const aprovado = statusFinal === 'Aprovado' || statusFinal === 'Liberado' || statusFinal === 'Aprovado c/ Coment.'
-
-    let emAtraso = false
-    if (base.dataPrevista && !aprovado) {
-      const prevista = new Date(base.dataPrevista)
-      emAtraso = prevista < hoje
-    }
-
-    return {
-      ...base,
-      export: exp,
-      statusFinal,
-      emAtraso,
-    }
+    const emAtraso = !isAprovado(statusFinal) && !!base.dataPrevista && new Date(base.dataPrevista) < hoje
+    return { ...base, export: exp, statusFinal, emAtraso }
   })
 }
 
 export function calcularKPIs(docs: DocumentoMerged[]) {
   const total = docs.length
   const emitidos = docs.filter(d => d.export !== undefined).length
-  const aprovados = docs.filter(d =>
-    d.statusFinal === 'Aprovado' ||
-    d.statusFinal === 'Liberado' ||
-    d.statusFinal === 'Aprovado c/ Coment.'
-  ).length
+  const aprovados = docs.filter(d => isAprovado(d.statusFinal)).length
   const emAnalise = docs.filter(d => d.statusFinal === 'Em Análise').length
   const reprovados = docs.filter(d => d.statusFinal === 'Reprovado').length
   const avancoGeral = total > 0 ? (aprovados / total) * 100 : 0
-
   return { total, emitidos, aprovados, emAnalise, reprovados, avancoGeral }
 }
 
@@ -79,18 +58,10 @@ export function calcularPorDisciplina(docs: DocumentoMerged[]) {
   const map = new Map<string, { total: number; aprovados: number; porStatus: Record<string, number> }>()
 
   for (const doc of docs) {
-    if (!map.has(doc.disciplina)) {
-      map.set(doc.disciplina, { total: 0, aprovados: 0, porStatus: {} })
-    }
+    if (!map.has(doc.disciplina)) map.set(doc.disciplina, { total: 0, aprovados: 0, porStatus: {} })
     const entry = map.get(doc.disciplina)!
     entry.total++
-    if (
-      doc.statusFinal === 'Aprovado' ||
-      doc.statusFinal === 'Liberado' ||
-      doc.statusFinal === 'Aprovado c/ Coment.'
-    ) {
-      entry.aprovados++
-    }
+    if (isAprovado(doc.statusFinal)) entry.aprovados++
     entry.porStatus[doc.statusFinal] = (entry.porStatus[doc.statusFinal] ?? 0) + 1
   }
 
@@ -105,39 +76,52 @@ export function calcularPorDisciplina(docs: DocumentoMerged[]) {
     .sort((a, b) => b.avanco - a.avanco)
 }
 
+export function calcularPorObra(docs: DocumentoMerged[]) {
+  const map = new Map<string, { total: number; aprovados: number; emAnalise: number; reprovados: number }>()
+
+  for (const doc of docs) {
+    const k = doc.obraCodigo || 'N/A'
+    if (!map.has(k)) map.set(k, { total: 0, aprovados: 0, emAnalise: 0, reprovados: 0 })
+    const e = map.get(k)!
+    e.total++
+    if (isAprovado(doc.statusFinal)) e.aprovados++
+    if (doc.statusFinal === 'Em Análise') e.emAnalise++
+    if (doc.statusFinal === 'Reprovado') e.reprovados++
+  }
+
+  return Array.from(map.entries())
+    .map(([obraCodigo, data]) => ({
+      obraCodigo,
+      ...data,
+      avanco: data.total > 0 ? (data.aprovados / data.total) * 100 : 0,
+    }))
+    .sort((a, b) => b.avanco - a.avanco)
+}
+
 export function calcularPorStatus(docs: DocumentoMerged[]) {
   const map = new Map<StatusFinal, number>()
-  for (const doc of docs) {
-    map.set(doc.statusFinal, (map.get(doc.statusFinal) ?? 0) + 1)
-  }
+  for (const doc of docs) map.set(doc.statusFinal, (map.get(doc.statusFinal) ?? 0) + 1)
   return Array.from(map.entries()).map(([status, count]) => ({ status, count }))
 }
 
 export function calcularCurvaS(docs: DocumentoMerged[]) {
-  // Group approvals by month using dataAlteracao
   const byMonth = new Map<string, number>()
-
   for (const doc of docs) {
-    if (
-      doc.export &&
-      (doc.statusFinal === 'Aprovado' || doc.statusFinal === 'Liberado' || doc.statusFinal === 'Aprovado c/ Coment.')
-    ) {
-      const raw = doc.export.dataAlteracao
-      // Format: "DD/MM/YYYY - HH:MM" or "DD/MM/YYYY"
-      const match = raw.match(/(\d{2})\/(\d{2})\/(\d{4})/)
+    if (doc.export && isAprovado(doc.statusFinal)) {
+      const match = doc.export.dataAlteracao.match(/(\d{2})\/(\d{2})\/(\d{4})/)
       if (match) {
         const key = `${match[3]}-${match[2]}`
         byMonth.set(key, (byMonth.get(key) ?? 0) + 1)
       }
     }
   }
-
-  const sorted = Array.from(byMonth.entries()).sort(([a], [b]) => a.localeCompare(b))
+  const meses = ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez']
   let acumulado = 0
-  return sorted.map(([mes, count]) => {
-    acumulado += count
-    const [ano, m] = mes.split('-')
-    const meses = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez']
-    return { mes: `${meses[parseInt(m) - 1]}/${ano.slice(2)}`, count, acumulado }
-  })
+  return Array.from(byMonth.entries())
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([mes, count]) => {
+      acumulado += count
+      const [ano, m] = mes.split('-')
+      return { mes: `${meses[parseInt(m) - 1]}/${ano.slice(2)}`, count, acumulado }
+    })
 }

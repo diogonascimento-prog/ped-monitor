@@ -63,7 +63,7 @@ export default function ProjetosPage() {
                   </div>
                   <div className="min-w-0 flex-1 pr-8">
                     <h3 className="text-white/85 font-semibold text-sm truncate">{p.name}</h3>
-                    <p className="text-white/35 text-xs truncate">{p.obra || '—'}</p>
+                    <p className="text-white/35 text-xs truncate">{p.obras.map(o => o.codigo).join(', ') || '—'}</p>
                   </div>
                 </div>
 

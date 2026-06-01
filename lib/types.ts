@@ -1,14 +1,4 @@
-export type Disciplina =
-  | 'CIVIL'
-  | 'EMEC'
-  | 'ELET'
-  | 'QUAL'
-  | 'EMEC/SUPR'
-  | 'CIVIL/SUPR'
-  | 'CIVIL/LIC'
-  | 'EMEC/EQUIP'
-  | 'ELET/EQUIP'
-  | string
+export type Disciplina = string
 
 export type StatusFinal =
   | 'Aprovado'
@@ -20,8 +10,15 @@ export type StatusFinal =
   | 'Cancelado'
   | 'Não Emitido'
 
+/** Obra detectada automaticamente pelo 2º segmento do código (PROJ-OBRA-...) */
+export interface Obra {
+  codigo: string   // ex: "MND", "POT"
+  nome: string     // ex: "Medeiros" (editável pelo usuário, senão igual ao código)
+}
+
 export interface DocumentoBase {
   codigoEngie: string
+  obraCodigo: string   // ex: "MND" — extraído do código automaticamente
   descricao: string
   disciplina: Disciplina
   dataPrevista: string
@@ -53,8 +50,8 @@ export interface ExportMeta {
 
 export interface Project {
   id: string
-  name: string
-  obra: string
+  name: string          // nome do conjunto (ex: "SE Assis")
+  obras: Obra[]         // obras detectadas automaticamente na base fixa
   createdAt: string
   baseFixa: DocumentoBase[]
   documentos: DocumentoMerged[]
@@ -89,7 +86,14 @@ export const ALL_STATUS: StatusFinal[] = [
   'Em Análise', 'Em Revisão', 'Cancelado', 'Não Emitido',
 ]
 
-export const DISCIPLINAS_PADRAO: Disciplina[] = [
-  'CIVIL', 'EMEC', 'ELET', 'QUAL', 'EMEC/SUPR',
-  'CIVIL/SUPR', 'CIVIL/LIC', 'EMEC/EQUIP', 'ELET/EQUIP',
-]
+/** Extrai o código de obra do código do documento (2º segmento: PROJ-OBRA-...) */
+export function extrairObraCodigo(codigoEngie: string): string {
+  const parts = codigoEngie.split('-')
+  return parts.length >= 2 ? parts[1].trim().toUpperCase() : 'N/A'
+}
+
+/** Detecta obras únicas a partir de uma lista de documentos */
+export function detectarObras(docs: DocumentoBase[]): Obra[] {
+  const codigos = Array.from(new Set(docs.map(d => d.obraCodigo))).filter(Boolean).sort()
+  return codigos.map(codigo => ({ codigo, nome: codigo }))
+}

@@ -9,7 +9,7 @@ import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
 import { CloudUpload, CheckCircle2, AlertCircle, ArrowRight, FileSpreadsheet } from 'lucide-react'
 import { toast } from 'sonner'
-import { DocumentoBase } from '@/lib/types'
+import { DocumentoBase, detectarObras } from '@/lib/types'
 
 type Step = 'info' | 'basefixa' | 'export' | 'done'
 
@@ -19,12 +19,12 @@ export default function NovaObraPage() {
 
   const [step, setStep] = useState<Step>('info')
   const [name, setName] = useState('')
-  const [obra, setObra] = useState('')
   const [baseFixa, setBaseFixa] = useState<DocumentoBase[] | null>(null)
   const [baseFixaFile, setBaseFixaFile] = useState('')
   const [projectId, setProjectId] = useState('')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+  const [obras, setObras] = useState<{ codigo: string; nome: string }[]>([])
 
   const baseRef = useRef<HTMLInputElement>(null)
   const exportRef = useRef<HTMLInputElement>(null)
@@ -37,6 +37,7 @@ export default function NovaObraPage() {
       if (docs.length === 0) throw new Error('Nenhum documento encontrado')
       setBaseFixa(docs)
       setBaseFixaFile(file.name)
+      setObras(detectarObras(docs))
       setError('')
     } catch (e) {
       setError(`Erro ao processar base fixa: ${e instanceof Error ? e.message : String(e)}`)
@@ -45,14 +46,14 @@ export default function NovaObraPage() {
   }
 
   function handleInfoNext() {
-    if (!name.trim()) { setError('Informe o nome da obra'); return }
+    if (!name.trim()) { setError('Informe o nome do projeto'); return }
     setError(''); setStep('basefixa')
   }
 
   function handleBaseFixaNext() {
     if (!baseFixa) { setError('Selecione o arquivo de base fixa'); return }
     setError('')
-    const proj = createProject(name.trim(), obra.trim(), baseFixa)
+    const proj = createProject(name.trim(), baseFixa)
     setProjectId(proj.id)
     setStep('export')
   }
@@ -63,10 +64,11 @@ export default function NovaObraPage() {
       const buffer = await file.arrayBuffer()
       const { documentos: exportDocs, meta } = parseExport(buffer)
       if (exportDocs.length === 0) throw new Error('Nenhum documento encontrado no export')
-      const proj = { id: projectId, baseFixa: baseFixa! }
-      const merged = mergeDocumentos(proj.baseFixa, exportDocs)
+      const merged = mergeDocumentos(baseFixa!, exportDocs)
       updateProjectExport(projectId, merged, meta)
-      toast.success('Obra criada com sucesso!', { description: `${merged.filter(d => d.export).length} documentos com dados` })
+      toast.success('Projeto criado com sucesso!', {
+        description: `${merged.filter(d => d.export).length} documentos com dados do GED`,
+      })
       setStep('done')
     } catch (e) {
       setError(`Erro: ${e instanceof Error ? e.message : String(e)}`)
@@ -84,11 +86,11 @@ export default function NovaObraPage() {
   return (
     <div className="p-7 max-w-xl space-y-7">
       <div>
-        <div className="text-white/25 text-xs font-medium uppercase tracking-wider mb-1">Obras / Nova</div>
-        <h1 className="text-white text-2xl font-bold tracking-tight">Cadastrar Obra</h1>
+        <div className="text-white/25 text-xs font-medium uppercase tracking-wider mb-1">Projetos / Novo</div>
+        <h1 className="text-white text-2xl font-bold tracking-tight">Cadastrar Projeto</h1>
+        <p className="text-white/35 text-sm mt-0.5">As obras são detectadas automaticamente pelo código dos documentos</p>
       </div>
 
-      {/* Steps indicator */}
       {step !== 'done' && (
         <div className="flex items-center gap-2">
           {steps.map((s, i) => (
@@ -113,27 +115,18 @@ export default function NovaObraPage() {
         </div>
       )}
 
-      {/* Step 1: Info */}
+      {/* Step 1 */}
       {step === 'info' && (
         <div className="space-y-5 rounded-2xl border border-white/6 bg-[#0a1020] p-6">
           <div className="space-y-1.5">
-            <label className="text-white/50 text-xs font-medium">Nome da Obra *</label>
+            <label className="text-white/50 text-xs font-medium">Nome do Projeto *</label>
             <Input
-              value={name}
-              onChange={e => setName(e.target.value)}
+              value={name} onChange={e => setName(e.target.value)}
               placeholder="ex: SE Assis — ENGIE"
               className="bg-white/5 border-white/10 text-white/80 placeholder:text-white/20 focus-visible:ring-blue-500/50"
               onKeyDown={e => e.key === 'Enter' && handleInfoNext()}
             />
-          </div>
-          <div className="space-y-1.5">
-            <label className="text-white/50 text-xs font-medium">Projeto / Contrato</label>
-            <Input
-              value={obra}
-              onChange={e => setObra(e.target.value)}
-              placeholder="ex: Asa Branca"
-              className="bg-white/5 border-white/10 text-white/80 placeholder:text-white/20 focus-visible:ring-blue-500/50"
-            />
+            <p className="text-white/25 text-xs">As obras serão detectadas automaticamente do código dos documentos (ex: ABSE-<strong>MND</strong>-... = obra MND)</p>
           </div>
           <Button onClick={handleInfoNext} className="w-full bg-blue-600 hover:bg-blue-500 text-white gap-2">
             Próximo <ArrowRight size={15} />
@@ -141,12 +134,12 @@ export default function NovaObraPage() {
         </div>
       )}
 
-      {/* Step 2: Base Fixa */}
+      {/* Step 2 */}
       {step === 'basefixa' && (
         <div className="space-y-4 rounded-2xl border border-white/6 bg-[#0a1020] p-6">
           <div>
             <h3 className="text-white/70 font-semibold text-sm mb-1">Upload da Base Fixa</h3>
-            <p className="text-white/30 text-xs">O arquivo Excel com a lista oficial de documentos do projeto (colunas: Código ENGIE, Descrição, Disciplina, Data Prevista).</p>
+            <p className="text-white/30 text-xs">Arquivo Excel com a lista oficial de documentos (colunas: Código ENGIE, Descrição, Disciplina, Data Prevista).</p>
           </div>
           <input ref={baseRef} type="file" accept=".xls,.xlsx" className="hidden"
             onChange={e => { const f = e.target.files?.[0]; if (f) handleBaseFixa(f); e.target.value = '' }}
@@ -159,7 +152,16 @@ export default function NovaObraPage() {
               <div className="flex flex-col items-center gap-2">
                 <CheckCircle2 size={28} className="text-emerald-400" />
                 <div className="text-emerald-300 text-sm font-medium">{baseFixaFile}</div>
-                <div className="text-white/30 text-xs">{baseFixa.length} documentos carregados</div>
+                <div className="text-white/30 text-xs">{baseFixa.length} documentos · {obras.length} obras detectadas</div>
+                {obras.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5 justify-center mt-1">
+                    {obras.map(o => (
+                      <span key={o.codigo} className="font-mono text-[10px] bg-blue-500/10 text-blue-300/70 px-2 py-0.5 rounded border border-blue-500/15">
+                        {o.codigo}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             ) : (
               <div className="flex flex-col items-center gap-2">
@@ -174,18 +176,18 @@ export default function NovaObraPage() {
               Voltar
             </Button>
             <Button onClick={handleBaseFixaNext} disabled={!baseFixa || loading} className="flex-1 bg-blue-600 hover:bg-blue-500 text-white gap-2">
-              Criar Obra <ArrowRight size={15} />
+              Criar Projeto <ArrowRight size={15} />
             </Button>
           </div>
         </div>
       )}
 
-      {/* Step 3: Export (opcional) */}
+      {/* Step 3 */}
       {step === 'export' && (
         <div className="space-y-4 rounded-2xl border border-white/6 bg-[#0a1020] p-6">
           <div>
             <h3 className="text-white/70 font-semibold text-sm mb-1">Upload do Export GED <span className="text-white/25 font-normal">(opcional)</span></h3>
-            <p className="text-white/30 text-xs">O export atual do sistema de GED com o histórico de revisões. Você pode adicionar depois.</p>
+            <p className="text-white/30 text-xs">Export do sistema GED com histórico de revisões. Pode adicionar depois.</p>
           </div>
           <input ref={exportRef} type="file" accept=".xls,.xlsx" className="hidden"
             onChange={e => { const f = e.target.files?.[0]; if (f) handleExport(f); e.target.value = '' }}
@@ -198,9 +200,10 @@ export default function NovaObraPage() {
             <div className="text-white/50 text-sm">Clique ou arraste o export</div>
             <div className="text-white/20 text-xs mt-1">Planilha_de_documentos.xls</div>
           </div>
+          {loading && <p className="text-blue-300 text-sm text-center">Processando...</p>}
           <Button
             variant="outline"
-            onClick={() => { toast.success('Obra criada!', { description: 'Adicione o export depois em Atualizar Dados' }); router.push('/projetos') }}
+            onClick={() => { toast.success('Projeto criado!', { description: 'Adicione o export depois em Atualizar Export' }); router.push('/projetos') }}
             className="w-full border-white/10 text-white/40 hover:bg-white/5 text-sm"
           >
             Pular — adicionar export depois
@@ -213,15 +216,17 @@ export default function NovaObraPage() {
         <div className="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-8 text-center space-y-4">
           <CheckCircle2 size={40} className="text-emerald-400 mx-auto" />
           <div>
-            <h3 className="text-white/80 font-semibold text-lg">{name} criada!</h3>
-            <p className="text-white/35 text-sm mt-1">Obra cadastrada com sucesso e selecionada como ativa.</p>
+            <h3 className="text-white/80 font-semibold text-lg">{name} criado!</h3>
+            <p className="text-white/35 text-sm mt-1">
+              {obras.length} obra{obras.length !== 1 ? 's' : ''} detectada{obras.length !== 1 ? 's' : ''}: {obras.map(o => o.codigo).join(', ')}
+            </p>
           </div>
           <div className="flex gap-2 justify-center">
             <Button onClick={() => router.push('/')} className="bg-blue-600 hover:bg-blue-500 text-white gap-2">
               Ver Dashboard <ArrowRight size={15} />
             </Button>
             <Button variant="outline" onClick={() => router.push('/projetos')} className="border-white/10 text-white/50 hover:bg-white/5">
-              Todas as Obras
+              Todos os Projetos
             </Button>
           </div>
         </div>
