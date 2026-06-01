@@ -1,0 +1,5900 @@
+[
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-SODE-0001",
+    "descricao": "Locação dos pontos de Sondagem - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-04-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-SORE-0001",
+    "descricao": "Relatório de Sondagem",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-21"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-SOET-0001",
+    "descricao": "Sondagem - Especificação Técnica",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-04-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-TODE-0001",
+    "descricao": "Levantamento Planialtimétrico",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-04-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-TMDE-0001",
+    "descricao": "Terraplenagem - Planta Geral",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-TMDE-0002",
+    "descricao": "Terraplenagem - Seções",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-TMET-0001",
+    "descricao": "Terraplenagem - Especificação Técnica",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0001",
+    "descricao": "Locação de Bases e Canaletas - Planta Geral",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0002",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Barra (66,6 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0003",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (71,6 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0004",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (83,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0005",
+    "descricao": "Fundação - Setor 500 kV - Seccionador LAV C/LT e S/LT- Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0006",
+    "descricao": "Fundação - Setor 500 kV - Seccionador SPH - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0007",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Corrente - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0008",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Potencial Capacitivo - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0009",
+    "descricao": "Fundação - Setor 500 kV - Para-Raios - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0010",
+    "descricao": "Fundação - Setor 500 kV - IP - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0011",
+    "descricao": "Fundação - Setor 500 kV - IP Barra de Transferência - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0012",
+    "descricao": "Fundação - Setor 500 kV - DJ - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0013",
+    "descricao": "Fundação - Setor 500 kV - Bobina de Bloqueio - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0014",
+    "descricao": "Fundação - Setor 500 kV - Pórtico - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0015",
+    "descricao": "Fundação - Setor 500 kV - Poste SPDA - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0001",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Barra (66,6 MVAr) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0002",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (71,6 MVAr) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0003",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (83,3 MVAr) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0004",
+    "descricao": "Fundação - Setor 500 kV - Seccionador SPV C/LT e S/LT- Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0005",
+    "descricao": "Fundação - Setor 500 kV - Seccionador SPH - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0006",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Corrente - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0007",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Potencial Capacitivo - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0008",
+    "descricao": "Fundação - Setor 500 kV - Para-Raios - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0009",
+    "descricao": "Fundação - Setor 500 kV - IP - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0010",
+    "descricao": "Fundação - Setor 500 kV - IP Barra de Transferência - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0011",
+    "descricao": "Fundação - Setor 500 kV - DJ - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0012",
+    "descricao": "Fundação - Setor 500 kV - Bobina de Bloqueio - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0013",
+    "descricao": "Fundação - Setor 500 kV - Pórtico - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0014",
+    "descricao": "Fundação - Setor 500 kV - Poste SPDA - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0029",
+    "descricao": "Fundação - Setor 500 kV - Coluna para Barra de Transferência dos Reatores - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0023",
+    "descricao": "Fundação - Setor 500 kV - Coluna para Barra de Transferência dos Reatores - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0016",
+    "descricao": "Fundação - Cubículo - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0017",
+    "descricao": "Fundação - GMG e Bacia de Captação - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0015",
+    "descricao": "Fundação - TSA e Bacia de Captação - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0016",
+    "descricao": "Fundação - GMG e Bacia de Captação - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0019",
+    "descricao": "Fundação - TSA e Bacia de Captação - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0022",
+    "descricao": "Fundação - Cubículo - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0027",
+    "descricao": "Fundação - Setor 500 kV – Merging Unit - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0020",
+    "descricao": "Fundação - Setor 500 kV - PR de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0021",
+    "descricao": "Fundação - Setor 500 kV - TC de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0022",
+    "descricao": "Fundação - Setor 500 kV - IP de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0023",
+    "descricao": "Fundação - Setor 500 kV - Reator de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0017",
+    "descricao": "Fundação - Setor 500 kV - PR de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0018",
+    "descricao": "Fundação - Setor 500 kV - TC de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0019",
+    "descricao": "Fundação - Setor 500 kV - IP de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0020",
+    "descricao": "Fundação - Setor 500 kV - Reator de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-27"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0026",
+    "descricao": "Fundação - Setor 500 kV - Seccionador de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-04-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUMC-0021",
+    "descricao": "Fundação - Setor 500 kV - Seccionador de Neutro – Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-04-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0024",
+    "descricao": "Base para Suporte de Tomadas CA/CC e Caixas de Iluminação - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0025",
+    "descricao": "Base para Caixas de Iluminação - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-FUDE-0028",
+    "descricao": "Fundação - Base Sobressalente - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CNDE-0001",
+    "descricao": "Locação de Canaletas - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CNDE-0002",
+    "descricao": "Detalhes de Canaletas - Tampas",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CNDE-0003",
+    "descricao": "Canaletas Simples - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CNDE-0004",
+    "descricao": "Canaletas Reforçadas - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CNDE-0005",
+    "descricao": "Caixas de Passagem - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CNMC-0001",
+    "descricao": "Canaleta Reforçada - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-DRDE-0001",
+    "descricao": "Drenagem Pluvial - Planta Geral",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-DRDE-0002",
+    "descricao": "Drenagem - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-DRMC-0001",
+    "descricao": "Drenagem - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-DRDE-0003",
+    "descricao": "Drenagem de Óleo - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-DRLI-0001",
+    "descricao": "Drenagem - Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-URDE-0001",
+    "descricao": "Urbanização - Setor 500/230 kV - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-URDE-0002",
+    "descricao": "Urbanização - Vias de Acesso - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-URDE-0003",
+    "descricao": "Urbanização - Alambrado da Área Energizada - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-URDE-0004",
+    "descricao": "Urbanização - Cerca de Propriedade - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-URDE-0006",
+    "descricao": "Urbanização - Portões - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0001",
+    "descricao": "Bacia de Captação de Água e Óleo - Reator Monofásico Barra (66,6 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0002",
+    "descricao": "Bacia de Captação de Água e Óleo - Reator Monofásico Linha (71,6 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0003",
+    "descricao": "Bacia de Captação de Água e Óleo - Reator Monofásico Linha (83,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0004",
+    "descricao": "Caixa Separadora de Água e Óleo - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0001",
+    "descricao": "Caixa Separadora de Água e Óleo - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0002",
+    "descricao": "Caixa Separadora de Água e Óleo - Memória de Cálculo Hidráulica",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0024",
+    "descricao": "Caixa Separadora de Água e Óleo - Impermeabilização e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0003",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (66,6 MVAr) - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0005",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (66,6 MVAr) - Dimensionais e Esforços",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0006",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (66,6 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0007",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (66,6 MVAr) - Fundações - Forma e Armadura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0004",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (66,6 MVAr) - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0005",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (71,6 MVAr) - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0008",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (71,6 MVAr) - Dimensionais e Esforços",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0009",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (71,6 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0010",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (71,6 MVAr) - Fundações - Forma e Armadura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0006",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (71,6 MVAr) - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0007",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0011",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Dimensionais e Esforços",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0012",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0013",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Fundações - Forma e Armadura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0008",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0025",
+    "descricao": "Fundação - Setor 500 kV - Caixa Separadora de Água e Óleo (83,3 MVar) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0012",
+    "descricao": "Fundação - Setor 500 kV - Caixa Separadora de Água e Óleo (83,3 MVar) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0026",
+    "descricao": "Fundação - Setor 500 kV - Caixa Separadora de Água e Óleo (71,6 MVar) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0013",
+    "descricao": "Fundação - Setor 500 kV - Caixa Separadora de Água e Óleo (71,6 MVar) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0027",
+    "descricao": "Fundação - Setor 500 kV - Caixa Separadora de Água e Óleo (66,6 MVar) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIMC-0014",
+    "descricao": "Fundação - Setor 500 kV - Caixa Separadora de Água e Óleo (66,6 MVar) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0017",
+    "descricao": "Locação de Extintores - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0018",
+    "descricao": "Proteção Contra Incêndio no Pátio - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0019",
+    "descricao": "Proteção Contra Incêndio - Casa de Comando - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0020",
+    "descricao": "Proteção Contra Incêndio - Escritório Administrativo - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0021",
+    "descricao": "Proteção Contra Incêndio - Galpão - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0022",
+    "descricao": "Proteção Contra Incêndio - Almoxarifado - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PILI-0001",
+    "descricao": "Proteção Contra Incêndio no Pátio - Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-PIDE-0023",
+    "descricao": "Projetos AVCB",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-CCDE-0001",
+    "descricao": "Casa de Comando - Arquitetônico - Planta Baixa",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-CCDE-0002",
+    "descricao": "Casa de Comando - Arquitetônico - Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-CCDE-0003",
+    "descricao": "Casa de Comando - Arquitetônico - Elevações e Fachadas",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-CCDE-0004",
+    "descricao": "Casa de Comando - Arquitetônico - Esquadrias e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-CCDE-0005",
+    "descricao": "Casa de Comando - Arquitetônico - Planta de Cobertura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-CCDE-0006",
+    "descricao": "Casa de Comando - Arquitetônico - Piso Elevado",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0001",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Fundações",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0002",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Vigas de Cobertura e Baldrame",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0003",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Lajes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0004",
+    "descricao": "Casa de Comando - Estrutural - Lajes de Piso e Detalhes de Alvenaria - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCMC-0001",
+    "descricao": "Casa de Comando - Estrutural - Lajes de Piso - Memorial de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0005",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Placas de Fechamento",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0006",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Pilares",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0007",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Plantas e Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCMC-0002",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0008",
+    "descricao": "Casa de Comando - Instalações Hidrosanitárias- Plantas, Isométrico e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0009",
+    "descricao": "Casa de Comando - Instalações Hidrosanitárias- Sistema de Tratamento de Esgoto",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCDE-0010",
+    "descricao": "Casa de Comando - Instalações Hidrosanitárias- Ligação do Sistema",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-CCLI-0001",
+    "descricao": "Casa de Comando - Instalações Hidrosanitárias- Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-EODE-0001",
+    "descricao": "Escritório Administrativo - Arquitetônico - Planta Baixa",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-EODE-0002",
+    "descricao": "Escritório Administrativo - Arquitetônico - Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-EODE-0003",
+    "descricao": "Escritório Administrativo - Arquitetônico - Elevações e Fachadas",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-EODE-0004",
+    "descricao": "Escritório Administrativo - Arquitetônico - Esquadrias e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-EODE-0005",
+    "descricao": "Escritório Administrativo - Arquitetônico - Planta de Cobertura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0001",
+    "descricao": "Escritório Administrativo - Estrutural - Pré-Moldado - Fundações",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0002",
+    "descricao": "Escritório Administrativo - Estrutural - Pré-Moldado - Vigas de Cobertura e Baldrame",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0003",
+    "descricao": "Escritório Administrativo - Estrutural - Pré-Moldado - Lajes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0004",
+    "descricao": "Escritório Administrativo - Estrutural - Lajes de Piso e Detalhes de Alvenaria - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EOMC-0001",
+    "descricao": "Escritório Administrativo - Estrutural - Lajes de Piso - Memorial de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0005",
+    "descricao": "Escritório Administrativo - Estrutural - Pré-Moldado - Placas de Fechamento",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0006",
+    "descricao": "Escritório Administrativo - Estrutural - Pré-Moldado - Pilares",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0007",
+    "descricao": "Escritório Administrativo - Estrutural - Pré-Moldado - Plantas e Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EOMC-0002",
+    "descricao": "Escritório Administrativo - Estrutural - Pré-Moldado - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0008",
+    "descricao": "Escritório Administrativo - Instalações Hidrosanitárias- Plantas, Isométrico e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0009",
+    "descricao": "Escritório Administrativo - Instalações Hidrosanitárias- Sistema de Tratamento de Esgoto",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EODE-0010",
+    "descricao": "Escritório Administrativo - Instalações Hidrosanitárias- Ligação do Sistema",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EOLI-0001",
+    "descricao": "Escritório Administrativo - Instalações Hidrosanitárias- Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-GPDE-0001",
+    "descricao": "Galpão - Arquitetônico - Planta Baixa",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-GPDE-0002",
+    "descricao": "Galpão - Arquitetônico - Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-GPDE-0003",
+    "descricao": "Galpão - Arquitetônico - Elevações e Fachadas",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-GPDE-0004",
+    "descricao": "Galpão - Arquitetônico - Esquadrias e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-GPDE-0005",
+    "descricao": "Galpão - Arquitetônico - Planta de Cobertura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0001",
+    "descricao": "Galpão - Estrutural - Pré-Moldado - Fundações",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0002",
+    "descricao": "Galpão - Estrutural - Pré-Moldado - Vigas de Cobertura e Baldrame",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0003",
+    "descricao": "Galpão - Estrutural - Pré-Moldado - Lajes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0004",
+    "descricao": "Galpão - Estrutural - Lajes de Piso - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPMC-0001",
+    "descricao": "Galpão - Estrutural - Lajes de Piso - Memorial de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0005",
+    "descricao": "Galpão - Estrutural - Pré-Moldado - Placas de Fechamento",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0006",
+    "descricao": "Galpão - Estrutural - Pré-Moldado - Pilares",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0007",
+    "descricao": "Galpão - Estrutural - Pré-Moldado - Plantas e Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPMC-0002",
+    "descricao": "Galpão - Estrutural - Pré-Moldado - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-GPDE-0009",
+    "descricao": "Galpão - Instalações Hidrosanitárias- Sistema de Tratamento de Esgoto",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-ALDE-0001",
+    "descricao": "Almoxarifado - Arquitetônico - Planta Baixa",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-ALDE-0002",
+    "descricao": "Almoxarifado - Arquitetônico - Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-ALDE-0003",
+    "descricao": "Almoxarifado - Arquitetônico - Elevações e Fachadas",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-ALDE-0004",
+    "descricao": "Almoxarifado - Arquitetônico - Esquadrias e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-A-ALDE-0005",
+    "descricao": "Almoxarifado - Arquitetônico - Planta de Cobertura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0001",
+    "descricao": "Almoxarifado - Estrutural - Pré-Moldado - Fundações",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0002",
+    "descricao": "Almoxarifado - Estrutural - Pré-Moldado - Vigas de Cobertura e Baldrame",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0003",
+    "descricao": "Almoxarifado - Estrutural - Pré-Moldado - Lajes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0004",
+    "descricao": "Almoxarifado - Estrutural - Lajes de Piso - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALMC-0001",
+    "descricao": "Almoxarifado - Estrutural - Lajes de Piso - Memorial de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0005",
+    "descricao": "Almoxarifado - Estrutural - Pré-Moldado - Placas de Fechamento",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0006",
+    "descricao": "Almoxarifado - Estrutural - Pré-Moldado - Pilares",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0007",
+    "descricao": "Almoxarifado - Estrutural - Pré-Moldado - Plantas e Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALMC-0002",
+    "descricao": "Almoxarifado - Estrutural - Pré-Moldado - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0008",
+    "descricao": "Almoxarifado - Instalações Hidrosanitárias- Plantas, Isométrico e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0009",
+    "descricao": "Almoxarifado - Instalações Hidrosanitárias- Sistema de Tratamento de Esgoto",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALDE-0010",
+    "descricao": "Almoxarifado - Instalações Hidrosanitárias- Ligação do Sistema",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ALLI-0001",
+    "descricao": "Almoxarifado - Instalações Hidrosanitárias- Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-L-ENT-LIC-PJ-UE-0001",
+    "descricao": "Canteiro de Obra - Arquitetônico",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-06-10"
+  },
+  {
+    "codigoEngie": "ABSE-MND-L-ENT-LIC-PJ-UE-0002",
+    "descricao": "Canteiro de Obra - Hidrossanitário",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-06-10"
+  },
+  {
+    "codigoEngie": "ABSE-MND-L-ENT-LIC-PJ-UE-0003",
+    "descricao": "Canteiro de Obra - Prevenção Contra Incêndio",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-06-10"
+  },
+  {
+    "codigoEngie": "ABSE-MND-L-ENT-LIC-MD-UE-0001",
+    "descricao": "Canteiro de Obra - Memorial Descritivo",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0001",
+    "descricao": "Arranjo Físico - Planta de Localização",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0002",
+    "descricao": "Arranjo Físico - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRMC-0001",
+    "descricao": "Dimensionamento Elétrico dos Barramentos - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0003",
+    "descricao": "Arranjo Físico - Setor 500 kV -  Planta Parcial I",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0004",
+    "descricao": "Arranjo Físico - Setor 500 kV -  Planta Parcial II",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0008",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte A1",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0009",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte B1 e C1",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0010",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte D1 e E1",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0011",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte F1",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0012",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte  G1 e H1",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0013",
+    "descricao": "Arranjo Físico - Setor 500 kV - Cortes H e I (Barras A e B)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0001",
+    "descricao": "Arranjo Físico - Setor 500 kV - Lista de Materiais de Barramento",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-17"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0007",
+    "descricao": "Arranjo Físico - Setor 500 kV - Lista de Materiais de Barramento (Neonergia)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-03-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0002",
+    "descricao": "Arranjo Físico - Setor 500 kV - Lista de Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-10"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0001",
+    "descricao": "Setor 500 kV - Conjunto de Ferragens em Aço Forjado - Cadeias de Ancoragem - Detalhes de Montagem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0002",
+    "descricao": "Setor 500 kV - Conjunto de Ferragens em Aço Forjado - Cadeias de Suspensão - Detalhes de Montagem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0006",
+    "descricao": "Setor 500 kV - Conjunto de Ferragens em Aço Forjado - Cadeias de Ancoragem e Suspensão - Detalhes de Montagem (Neoenergia)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-03-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0003",
+    "descricao": "Setor 500 kV - Conjunto de Ferragens para Cabos Para-raios - Detalhes de Montagem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0015",
+    "descricao": "SE MEDEIROS NETO II - 500/230KV - ARRANJO FÍSICO - SETOR 500 KV - CORTE (Existente Neoenergia - SE-BA.MN2-EM-A1-0012)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0017",
+    "descricao": "SE MEDEIROS NETO II - 500/230KV - ARRANJO FÍSICO - SETOR 500 KV - CORTE (Existente Neoenergia - SE-BA.MN2-EM-A1-0013)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0008",
+    "descricao": "Lista de Materiais Sobressalentes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-03-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0001",
+    "descricao": "Requisitos para Estruturas (Pórticos) - Setor 500kV - Planta, Cortes, Detalhes e Diagrama de Cargas",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-09"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESLI-0001",
+    "descricao": "Estruturas Metalicas - Setor 500 kV - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-09"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESMC-0001",
+    "descricao": "Requisitos para Estruturas (Pórticos) - Geral - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-24"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CBMC-0001",
+    "descricao": "Esticamento dos Cabos Condutores e Para-Raios - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0002",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Planta - Dimensional e Esforços (ABTE)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESMC-0007",
+    "descricao": "Esforços Mecânicos - Setor 500 kV - Pórticos - Memória de Cálculo (ABTE)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0003",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para TC, TPC, PR e IP - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0004",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Colunas para Barra de Transferência - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0005",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para Seccionadores SPH - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0006",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para Seccionadores LAV - Dimensional e Esforços - Com Lâmina de Terra",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0007",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para Seccionadores LAV - Dimensional e Esforços - Sem Lâmina de Terra",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0008",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suportes para Equipamento de Neutro - Reator, TCN, PRN e IPN",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0009",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para BB - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-09"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESLI-0002",
+    "descricao": "Estruturas Metalicas - Setor 500 kV - Lista de Materiais - Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESMC-0006",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-14"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESMC-0002",
+    "descricao": "Esforços Mecânicos - Equipamentos - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-24"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0005",
+    "descricao": "Arranjo Físico - Serviços Auxiliares - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-22"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0014",
+    "descricao": "Arranjo Físico - Serviços Auxiliares - Cortes e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-22"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0003",
+    "descricao": "Arranjo Físico - Serviços Auxiliares - Lista de Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-22"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0004",
+    "descricao": "Arranjo Físico - Serviços Auxiliares - Lista de Cabos e Acessórios MT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-22"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFMC-0003",
+    "descricao": "Arranjo Físico - Serviços Auxiliares - Cabos de Média Tensão - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-22"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0006",
+    "descricao": "Arranjo Físico - Fechamento de Neutro (83,3 MVAr) -  Plantas e Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0018",
+    "descricao": "Arranjo Físico - Fechamento de Neutro (71,6 MVAr) -  Plantas e Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0019",
+    "descricao": "Arranjo Físico - Fechamento de Neutro (66,6 MVAr) -  Plantas e Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0005",
+    "descricao": "Arranjo Físico - Fechamento de Neutro - Lista de Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFLI-0006",
+    "descricao": "Arranjo Físico - Fechamento de Neutro - Lista de Materiais de Barramento",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0007",
+    "descricao": "Conjunto de Ferragens em Aço Forjado - Fechamento de Neutro - Cadeias de Ancoragem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0007",
+    "descricao": "Blindagem do Pátio (SPDA) - Setor 500kV - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFDE-0016",
+    "descricao": "Blindagem do Pátio (SPDA) - Setores 500/230kV - Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESLI-0003",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Blindagem - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-09"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-AFMC-0002",
+    "descricao": "Blindagem do Pátio (SPDA) - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATDE-0001",
+    "descricao": "Malha de Terra - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATDE-0002",
+    "descricao": "Malha de Aterramento - Setor 500 kV - Planta Parcial I",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATDE-0003",
+    "descricao": "Malha de Aterramento - Setor 500 kV - Planta Parcial II",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATMC-0001",
+    "descricao": "Malha de Terra - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATMC-0002",
+    "descricao": "Malha de Terra - Derivações - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATLI-0001",
+    "descricao": "Malha de Aterramento - Setor 500 kV - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATDE-0004",
+    "descricao": "Malha de trerra- Setor 500 kV - Locação dos Pontos de Sondagem Geoelértica",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CNDE-0001",
+    "descricao": "Via de Cabos - Eletrodutos de Pátio - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CNLI-0001",
+    "descricao": "Via de Cabos - Setor 500 kV - Eletrodutos de Pátio - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CNDE-0004",
+    "descricao": "Via de Cabos - Infraestrutura para F.O - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CNLI-0002",
+    "descricao": "Via de Cabos - Infraestrutura para F.O - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0001",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator Monofásico (66,6 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0002",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator Monofásico (71,6 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0003",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator Monofásico (83,3 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0004",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Cubículo Comum RL (71,6 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0005",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Postes de Concreto",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0006",
+    "descricao": "INSTALAÇÃO DE EQUIPAMENTOS - ISOLADOR DE PEDESTAL 500 KV - PLANTA, VISTAS E DETALHES",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0007",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Conjunto de Pórticos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0008",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Colunas pata Barra de Transferência",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0009",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Disjuntor",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0010",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador LAV C/LT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0011",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador LAV S/LT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0012",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador EVL S/LT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0013",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Transformador de Corrente",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0014",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Transformador de Potencial Capacitivo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0015",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Para-Raios",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0016",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Isolador de Pedestal",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0017",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Bobina de Bloqueio",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0018",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Barra de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0019",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Barra de Transferência",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTLI-0001",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0025",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares – GMG",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0026",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares – TSA",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0027",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares – Cubículo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTLI-0003",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares -  Lista de Materias",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0020",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0021",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - TC de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0022",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - IP de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0023",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - PR de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0024",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTLI-0002",
+    "descricao": "Detalhes de Instalação - Equipamentos de Neutro - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0028",
+    "descricao": "Detalhes de Instalação - Geral - Canaletas",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0029",
+    "descricao": "Detalhes de Instalação - Geral - Cercas e Portões",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0030",
+    "descricao": "Detalhes de Instalação - Geral - Cercas e Portões (Neutro)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTDE-0032",
+    "descricao": "Detalhes de Instalação - Geral - Caixas de Distribuição do Pátio",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-DTLI-0004",
+    "descricao": "Detalhes de Instalação - Geral - Lista de Materias",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0014",
+    "descricao": "Estruturas Metálicas - Suporte para Projetores de Iluminação",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0015",
+    "descricao": "Estruturas Metálicas - Suporte para Caixas de Iluminação e Tomadas",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESLI-0004",
+    "descricao": "Estruturas Metálicas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-13"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ILDE-0001",
+    "descricao": "Iluminação e Tomadas de Pátio - Setor 500 kV - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ILDE-0004",
+    "descricao": "Iluminação e Tomadas de Pátio - Diagramas Elétricos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ILDE-0005",
+    "descricao": "Iluminação e Tomadas de Pátio - Caixa de Interligação da Iluminação",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ILDE-0006",
+    "descricao": "Iluminação e Tomadas de Pátio - Detalhes de Instalação",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ILMC-0001",
+    "descricao": "Iluminação e Tomadas de Pátio - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ILLI-0001",
+    "descricao": "Iluminação e Tomadas de Pátio - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0001",
+    "descricao": "Instalações Prediais  - Disposição de Painéis - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0002",
+    "descricao": "Instalações Prediais  - Suporte para Paineis - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCLI-0001",
+    "descricao": "Instalações Prediais  - Suporte para Paineis - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0003",
+    "descricao": "Instalações Prediais  - Aterramento - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCLI-0002",
+    "descricao": "Instalações Prediais  - Aterramento - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0004",
+    "descricao": "Instalações Prediais  - Climatização - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCLI-0003",
+    "descricao": "Instalações Prediais  - Climatização - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCMC-0001",
+    "descricao": "Instalações Prediais  - Climatização - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0005",
+    "descricao": "Instalações Prediais  - Eletrodutos Embutidos - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCLI-0004",
+    "descricao": "Instalações Prediais  - Eletrodutos Embutidos - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0006",
+    "descricao": "Instalações Prediais  - Interligação de Fibra Óptica - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCLI-0005",
+    "descricao": "Instalações Prediais  - Interligação de Fibra Óptica - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0007",
+    "descricao": "Instalações Prediais  - Iluminação e Tomadas - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0008",
+    "descricao": "Instalações Prediais  - Iluminação e Tomadas - Diagramas Elétricos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0009",
+    "descricao": "Instalações Prediais  - Iluminação e Tomadas - Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCMC-0002",
+    "descricao": "Instalações Prediais  - Iluminação e Tomadas - Memorial de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCLI-0006",
+    "descricao": "Instalações Prediais  - Iluminação e Tomadas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0012",
+    "descricao": "Instalações Prediais  - SDAI - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCLI-0008",
+    "descricao": "Instalações Prediais  - SDAI - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCDE-0013",
+    "descricao": "SE MEDEIROS NETO II - 500/230KV - DISPOSIÇÃO DE PAINÉIS - CASA DE COMANDO - PLANTA",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-12-02"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EODE-0001",
+    "descricao": "Escritório Administrativo  - Aterramento - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EOLI-0001",
+    "descricao": "Escritório Administrativo  - Aterramento - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EODE-0002",
+    "descricao": "Escritório Administrativo  - Climatização - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EOLI-0002",
+    "descricao": "Escritório Administrativo  - Climatização - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EOMC-0001",
+    "descricao": "Escritório Administrativo  - Climatização - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EODE-0003",
+    "descricao": "Escritório Administrativo  - Iluminação e Tomadas - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EODE-0004",
+    "descricao": "Escritório Administrativo  - Iluminação e Tomadas - Diagramas Elétricos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EODE-0005",
+    "descricao": "Escritório Administrativo  - Iluminação e Tomadas - Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EOMC-0002",
+    "descricao": "Escritório Administrativo  - Iluminação e Tomadas - Memorial de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EOLI-0003",
+    "descricao": "Escritório Administrativo  - Iluminação e Tomadas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EODE-0008",
+    "descricao": "Escritório Administrativo  - SDAI - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-EOLI-0005",
+    "descricao": "Escritório Administrativo  - SDAI - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-15"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GADE-0001",
+    "descricao": "Galpão  - Aterramento - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GALI-0001",
+    "descricao": "Galpão  - Aterramento - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GADE-0002",
+    "descricao": "Galpão  - Climatização - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GALI-0002",
+    "descricao": "Galpão  - Climatização - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GAMC-0001",
+    "descricao": "Galpão  - Climatização - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GADE-0003",
+    "descricao": "Galpão  - Iluminação e Tomadas - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GADE-0004",
+    "descricao": "Galpão  - Iluminação e Tomadas - Diagramas Elétricos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GADE-0005",
+    "descricao": "Galpão  - Iluminação e Tomadas - Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GAMC-0002",
+    "descricao": "Galpão  - Iluminação e Tomadas - Memorial de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GALI-0003",
+    "descricao": "Galpão  - Iluminação e Tomadas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GADE-0008",
+    "descricao": "Galpão  - SDAI - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GALI-0005",
+    "descricao": "Galpão  - SDAI - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALDE-0001",
+    "descricao": "Almoxarifado  - Aterramento - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALLI-0001",
+    "descricao": "Almoxarifado  - Aterramento - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALDE-0002",
+    "descricao": "Almoxarifado  - Climatização - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALLI-0002",
+    "descricao": "Almoxarifado  - Climatização - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALMC-0001",
+    "descricao": "Almoxarifado  - Climatização - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALDE-0003",
+    "descricao": "Almoxarifado  - Iluminação e Tomadas - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALDE-0004",
+    "descricao": "Almoxarifado  - Iluminação e Tomadas - Diagramas Elétricos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALDE-0005",
+    "descricao": "Almoxarifado  - Iluminação e Tomadas - Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALMC-0002",
+    "descricao": "Almoxarifado  - Iluminação e Tomadas - Memorial de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALLI-0003",
+    "descricao": "Almoxarifado  - Iluminação e Tomadas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALDE-0008",
+    "descricao": "Almoxarifado  - SDAI - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ALLI-0005",
+    "descricao": "Almoxarifado  - SDAI - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DUDE-0001",
+    "descricao": "Diagrama Unifilar Simplificado - Setores 500/230kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-02-28"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-WSMD-0001",
+    "descricao": "Workstatement -  Serviço Auxiliar",
+    "disciplina": "ELET",
+    "dataPrevista": "2025-07-01"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DUDE-0003",
+    "descricao": "Diagrama Unifilar de Serviços Auxiliares Corrente Alternada - 13,8kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DUDE-0004",
+    "descricao": "Diagrama Unifilar - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-10"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DUDE-0005",
+    "descricao": "Diagrama Unifilar - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-10"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-CUMC-0001",
+    "descricao": "Memória de Cálculo - Cubículo blindado 13,8kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-10"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DFDE-0001",
+    "descricao": "Diagrama Funcional - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DFDE-0002",
+    "descricao": "Diagrama Funcional - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-TSMC-0001",
+    "descricao": "Memória de Cálculo - TSA e GMG 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-BBMC-0001",
+    "descricao": "Memória de Cálculo - Bateria e Retificador 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-TCES-0001",
+    "descricao": "Estudo de Saturação TCs",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-09-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DCDE-0001",
+    "descricao": "Diagrama Construtivo - Painel Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DCDE-0002",
+    "descricao": "Diagrama Construtivo - Painel Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0001",
+    "descricao": "Lista de Fiação - Painel Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0002",
+    "descricao": "Lista de Fiação - Painel Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0004",
+    "descricao": "Lista de Cabos - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0005",
+    "descricao": "Lista de Cabos - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0006",
+    "descricao": "Lista de Cabos - Painel de Interface",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0007",
+    "descricao": "Lista de Cabos - Painel IHM",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-21"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0008",
+    "descricao": "Lista de Cabos - Seção A'X - Bay LT Poções III C2",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0009",
+    "descricao": "Lista de Cabos - Seção DX - LT João Neiva II C2 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0010",
+    "descricao": "Lista de Cabos - Seção A'Z - Reator de Barra 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-21"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0011",
+    "descricao": "Lista de Cabos - Seção A'Y - Disjuntor Central 752A'Y 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-LCLI-0012",
+    "descricao": "Lista de Cabos - Controle Serviços Auxiliares CA e CC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-CBMC-0001",
+    "descricao": "Memória de Cálculo - Cabos de controle, força e trip",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0001",
+    "descricao": "Lista de Cabos - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0002",
+    "descricao": "Lista de Cabos - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0003",
+    "descricao": "Lista de Cabos - Painel de Interface",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0004",
+    "descricao": "Lista de Cabos - Painel IHM",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0005",
+    "descricao": "Lista de Cabos - Seção A'X - Bay LT Poções III C2",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0006",
+    "descricao": "Lista de Cabos - Seção DX - LT João Neiva II C2 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0007",
+    "descricao": "Lista de Cabos - Seção A'Z - Reator de Barra 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0008",
+    "descricao": "Lista de Cabos - Seção A'Y - Disjuntor Central 752A'Y 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-09-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-DIDE-0009",
+    "descricao": "Lista de Cabos - Controle Serviços Auxiliares CA e CC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSMA-0001",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSDE-0001",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSFD-0001",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSDE-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Esquema elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSFD-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSPI-0001",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSRT-0001",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSMA-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 2) - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSDE-0003",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 2) - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSFD-0003",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 2) - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSDE-0004",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 2) - Esquema elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSFD-0004",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 2) - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSPI-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 2) - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-TSRT-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 2) - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GMMA-0001",
+    "descricao": "Grupo Motor Gerador - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GMDE-0001",
+    "descricao": "Grupo Motor Gerador - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GMFD-0001",
+    "descricao": "Grupo Motor Gerador - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GMDE-0002",
+    "descricao": "Grupo Motor Gerador - Esquema Elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GMFD-0002",
+    "descricao": "Grupo Motor Gerador - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GMPI-0001",
+    "descricao": "Grupo Motor Gerador - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-GMRT-0001",
+    "descricao": "Grupo Motor Gerador - Relatório de Teste",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBMA-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBDE-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBFD-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBPI-0001",
+    "descricao": "Banco de Baterias 125 Vcc - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBRT-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBMA-0002",
+    "descricao": "Retificador 125 Vcc - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBDE-0002",
+    "descricao": "Retificador 125 Vcc - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBFD-0002",
+    "descricao": "Retificador 125 Vcc - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBDE-0003",
+    "descricao": "Retificador 125 Vcc - Esquema Elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBFD-0003",
+    "descricao": "Retificador 125 Vcc - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBPI-0002",
+    "descricao": "Retificador 125 Vcc - PlT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BBRT-0002",
+    "descricao": "Retificador 125 Vcc - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CUMA-0001",
+    "descricao": "Cubículo de Média Tensão - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CUDE-0001",
+    "descricao": "Cubículo de Média Tensão - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CUFD-0001",
+    "descricao": "Cubículo de Média Tensão - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CUDE-0002",
+    "descricao": "Cubículo de Média Tensão - Esquema Elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CUFD-0002",
+    "descricao": "Cubículo de Média Tensão - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CUPI-0001",
+    "descricao": "Cubículo de Média Tensão - PlT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CURT-0001",
+    "descricao": "Cubículo de Média Tensão - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-CJDE-0001",
+    "descricao": "Caixa de Junção TP",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-CJDE-0002",
+    "descricao": "Caixa de Junção TC",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-CDDE-0003",
+    "descricao": "Caixa de Distribuição CA/CC",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-CDDE-0004",
+    "descricao": "Caixa de Pátio - TPC (Barra)",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-E-CDDE-0005",
+    "descricao": "Caixa de Pátio - TPC (Barra) - Existente Neoenergia",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-06-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0017",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Colunas - Detalhes Construtivos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0018",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Vigas - Detalhes Construtivos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0019",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Gabaritos e Chumbadores - Detalhes Construtivos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-06"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESMC-0003",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESRE-0001",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Relatório de Inspeção",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-17"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESLI-0005",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Lista de Chumbadores",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-06"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESRE-0002",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Chumbadores - Relatório de Inspeção",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-17"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESMC-0005",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Memória de Càlculo (ABTE)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0023",
+    "descricao": "Estruturas Metálicas - Setor 500 KV - Pórticos - Colunas - Detalhes Construtivos (ABTE)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0024",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Vigas - Detalhes Construtivos (ABTE)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0025",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Gabaritos e Chumbadores - Detalhes Construtivos (ABTE)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0020",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Detalhes Construtivos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0021",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Gabaritos e Chumbadores - Detalhes Construtivos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-19"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESMC-0004",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESRE-0003",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Relatório de Inspeção",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESLI-0006",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Lista de Chumbadores",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-26"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESRE-0004",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Chumbadores - Relatório de Inspeção",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0026",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Detalhes Construtivos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESDE-0027",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Gabaritos e Chumbadores - Detalhes Construtivos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESLI-0008",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Lista de Chumbadores",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESPI-0001",
+    "descricao": "Estruturas Metálicas - Pórticos - Plano de Inspeções e Testes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESPI-0002",
+    "descricao": "Estruturas Metálicas - Suporte de Equipamentos - Plano de Inspeções e Testes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ESPI-0003",
+    "descricao": "Estruturas Metálicas - Chumbadores - Plano de Inspeções e Testes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRET-0001",
+    "descricao": "Cabos de Alumínio - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRET-0004",
+    "descricao": "Cabos de Alumínio - Dimensional (Neoenergia)",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRPI-0001",
+    "descricao": "Cabos de Alumínio - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRRE-0001",
+    "descricao": "Cabos de Alumínio - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-PRET-0001",
+    "descricao": "Cabos de Aço - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-PRPI-0001",
+    "descricao": "Cabos de Aço - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-PRRE-0001",
+    "descricao": "Cabos de Aço - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATET-0001",
+    "descricao": "Cabos de Cobre Nu - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATPI-0001",
+    "descricao": "Cabos de Cobre Nu - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-30"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-ATRE-0001",
+    "descricao": "Cabos de Cobre Nu - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-01-07"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0004",
+    "descricao": "Isoladores de Pedestal - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFPI-0001",
+    "descricao": "Isoladores de Pedestal - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFRE-0001",
+    "descricao": "Isoladores de Pedestal - Relatório de Ensaios de Tipo",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFRT-0001",
+    "descricao": "Isoladores de Pedestal - Relatório de Ensaios de Rotina",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRET-0002",
+    "descricao": "Isoladores de Disco - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRET-0005",
+    "descricao": "Isoladores de Disco - Dimensional (Neoenergia)",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRPI-0002",
+    "descricao": "Isoladores de Disco - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRRE-0002",
+    "descricao": "Isoladores de Disco - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRET-0003",
+    "descricao": "Tubos de Alumínio - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRPI-0003",
+    "descricao": "Tubos de Alumínio - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-BRRE-0003",
+    "descricao": "Tubos de Alumínio - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0005",
+    "descricao": "Ferragens de Cadeia - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFDE-0008",
+    "descricao": "Ferragens de Cadeia - Caderno de Desenhos (Neoenergia)",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFPI-0002",
+    "descricao": "Ferragens de Cadeia - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-IFRE-0002",
+    "descricao": "Ferragens de Cadeia - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CTDE-0001",
+    "descricao": "Conectores de Alumínio - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CTDE-0003",
+    "descricao": "Conectores de Alumínio - Caderno de Desenhos (Neoenergia)",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CTPI-0001",
+    "descricao": "Conectores de Alumínio - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CTRT-0001",
+    "descricao": "Conectores de Alumínio - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CTDE-0002",
+    "descricao": "Conectores de Aterramento - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CTPI-0002",
+    "descricao": "Conectores de Aterramento - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CTRE-0002",
+    "descricao": "Conectores de Aterramento - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-01-06"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CBET-0001",
+    "descricao": "Cabos de Força e Controle - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CBPI-0001",
+    "descricao": "Cabos de Força e Controle - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CBRE-0001",
+    "descricao": "Cabos de Força e Controle - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-02-28"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCPI-0001",
+    "descricao": "Suporte de Painéis - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-02-21"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CCRE-0001",
+    "descricao": "Suporte de Painéis - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-06-23"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CXPI-0001",
+    "descricao": "Caixas de Iluminação - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-01-09"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CXRE-0001",
+    "descricao": "Caixas de Iluminação - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CXPI-0002",
+    "descricao": "Caixas de TCs - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CXRE-0002",
+    "descricao": "Caixas de TCs - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CXPI-0003",
+    "descricao": "Caixas de TPs - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-M-CXRE-0003",
+    "descricao": "Caixas de TPs - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-16"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPPI-0001",
+    "descricao": "Parede Corta-Fogo - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPRE-0001",
+    "descricao": "Parede Corta-Fogo - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-01-08"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPPI-0002",
+    "descricao": "Casa de Comando - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-09-05"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPRE-0002",
+    "descricao": "Casa de Comando - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-02-17"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPPI-0005",
+    "descricao": "Estruturas Pré-fabricadas - Escritório, Almoxarifado e Galpão - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-09-20"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPRE-0005",
+    "descricao": "Escritório - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-03-03"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPPI-0006",
+    "descricao": "Galpão - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-04"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPRE-0006",
+    "descricao": "Galpão - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-03-03"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPPI-0007",
+    "descricao": "Almoxarifado - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-21"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPRE-0007",
+    "descricao": "Almoxarifado - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-03-03"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPPI-0003",
+    "descricao": "Caixa Separadora de Água e Óleo - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-18"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPRE-0003",
+    "descricao": "Caixa Separadora de Água e Óleo - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-04-17"
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPPI-0004",
+    "descricao": "Canaletas - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-EPRE-0004",
+    "descricao": "Canaletas - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-MND-ENT-C-ESDE-0001",
+    "descricao": "Escada Disjuntor - Setor 500 kV – Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-05-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-SODE-0001",
+    "descricao": "Locação dos pontos de Sondagem - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-02-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-SORE-0001",
+    "descricao": "Relatório de Sondagem",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-SOET-0001",
+    "descricao": "Sondagem - Especificação Técnica",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-02-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-TODE-0001",
+    "descricao": "Levantamento Planialtimétrico",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-TMDE-0001",
+    "descricao": "Terraplanagem - Setor 500/230kV - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-TMDE-0002",
+    "descricao": "Terraplenagem - Seções",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-TMET-0001",
+    "descricao": "Terraplanagem - Especificação Técnica",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-TMMC-0001",
+    "descricao": "Terraplanagem - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-12-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0001",
+    "descricao": "Arranjo Geral de Fundações Setor 500/230kV – Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-19"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0002",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Barra (50 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0003",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (63,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0004",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (83,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0005",
+    "descricao": "Fundação - Setor 500 kV - Seccionador SPV - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0006",
+    "descricao": "Fundação - Setor 500 kV - Seccionador EVL - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0007",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Corrente - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0008",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Potencial Capacitivo - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0009",
+    "descricao": "Fundação - Setor 500 kV - Para-Raios - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0010",
+    "descricao": "Fundação - Setor 500 kV - IP - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0011",
+    "descricao": "Fundação - Setor 500 kV - Coluna para Barra de Transferência - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0012",
+    "descricao": "Fundação - Setor 500 kV - DJ - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0013",
+    "descricao": "Fundação - Setor 500 kV - Bobina de Bloqueio - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0014",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Intermediários - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0015",
+    "descricao": "Fundação - Setor 500 kV - Poste SPDA - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0001",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Barra (50 MVAr) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0002",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (63,3 MVAr) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0003",
+    "descricao": "Fundação - Setor 500 kV - Reator Monofásico Linha (83,3 MVAr) - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0004",
+    "descricao": "Fundação - Setor 500 kV - Seccionador SPV - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0005",
+    "descricao": "Fundação - Setor 500 kV - Seccionador EVL - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0006",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Corrente - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0007",
+    "descricao": "Fundação - Setor 500 kV - Transformador de Potencial Capacitivo - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0008",
+    "descricao": "Fundação - Setor 500 kV - Para-Raios - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0009",
+    "descricao": "Fundação - Setor 500 kV - IP - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0010",
+    "descricao": "Fundação - Setor 500 kV - Coluna para Barra de Transferência - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0011",
+    "descricao": "Fundação - Setor 500 kV - DJ - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0012",
+    "descricao": "Fundação - Setor 500 kV - Bobina de Bloqueio - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0013",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Intermediários - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0014",
+    "descricao": "Fundação - Setor 500 kV - Poste SPDA - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0024",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Entrada de linha - Memória de Cálculo (Tubulão)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-03-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0027",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Entrada de linha - Formas e Armaduras (Tubulão)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-03-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0028",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Entrada de linha - Formas e Armaduras (Sapata)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-04-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0025",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Entrada de linha - Memória de Cálculo (Sapata)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-04-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0029",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Intermediários - Formas e Armaduras (Sapata)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-04-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0026",
+    "descricao": "Fundação - Setor 500 kV - Pórticos Intermediários - Memória de Cálculo (Sapata)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-04-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0030",
+    "descricao": "Fundação - Setor 500 kV - DJ - Formas e Armaduras (Sapata)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-05-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0027",
+    "descricao": "Fundação - Setor 500 kV - DJ - Memória de Cálculo (Sapata)",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-05-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0016",
+    "descricao": "Fundação - Setor 500 kV - Reator de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0017",
+    "descricao": "Fundação - Setor 500 kV - PR de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0018",
+    "descricao": "Fundação - Setor 500 kV - TC de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0019",
+    "descricao": "Fundação - Setor 500 kV - IP de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0025",
+    "descricao": "Fundação - Setor 500 kV - Seccionador de Neutro - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0015",
+    "descricao": "Fundação - Setor 500 kV - Reator de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0016",
+    "descricao": "Fundação - Setor 500 kV - PR de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0017",
+    "descricao": "Fundação - Setor 500 kV - TC de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0018",
+    "descricao": "Fundação - Setor 500 kV - IP de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0022",
+    "descricao": "Fundação - Setor 500 kV - Seccionador de Neutro - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0020",
+    "descricao": "Fundação - Cubículo - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0019",
+    "descricao": "Fundação - Cubículo - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0021",
+    "descricao": "Fundação e Bacia - GMG - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0020",
+    "descricao": "Fundação e Bacia - GMG - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0022",
+    "descricao": "Fundação e Bacia - TSA - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUMC-0021",
+    "descricao": "Fundação e Bacia - TSA - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0023",
+    "descricao": "Base para Suporte de Tomadas CA/CC e Caixas de Iluminação - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-17"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-FUDE-0024",
+    "descricao": "Fundação - Base Sobressalente - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-17"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CNDE-0001",
+    "descricao": "Canaletas de Cabos e Caixas de Passagem - Setor 500kV - Planta Geral",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CNDE-0002",
+    "descricao": "Detalhes de Canaletas - Tampas",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CNDE-0003",
+    "descricao": "Canaletas Simples - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CNDE-0004",
+    "descricao": "Canaletas Reforçadas - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CNDE-0005",
+    "descricao": "Caixas de Passagem - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CNMC-0001",
+    "descricao": "Canaleta Reforçada - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-DRDE-0001",
+    "descricao": "Drenagem Pluvial - Setores 500kV e 230kV - Planta Geral",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-DRDE-0002",
+    "descricao": "Drenagem Pátio - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-DRMC-0001",
+    "descricao": "Drenagem - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-DRDE-0003",
+    "descricao": "Drenagem de Óleo - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-DRLI-0001",
+    "descricao": "Drenagem - Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-06-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-URDE-0001",
+    "descricao": "Vias de Circulação e Urbanização - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-URDE-0003",
+    "descricao": "Cercas da Área Energizada e Portões - Setor 500/230kV - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-URDE-0005",
+    "descricao": "Cerca de Propriedade - Planta Parcial e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-14"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0001",
+    "descricao": "Bacia de Captação de Água e Óleo - Reator Monofásico Barra (50 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0002",
+    "descricao": "Bacia de Captação de Água e Óleo - Reator Monofásico Linha (63,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0003",
+    "descricao": "Bacia de Captação de Água e Óleo - Reator Monofásico Linha (83,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0004",
+    "descricao": "Caixa Separadora de Água e Óleo - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0001",
+    "descricao": "Caixa Separadora de Água e Óleo - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0002",
+    "descricao": "Caixa Separadora de Água e Óleo - Memória de Cálculo Hidráulica",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0021",
+    "descricao": "Caixa Separadora de Água e Óleo - Impermeabilização e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-07"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0022",
+    "descricao": "Caixa Separadora de Água e Óleo - Piso - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-07"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0003",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (50 MVAr) - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0005",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (50 MVAr) - Dimensionais e Esforços",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0006",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (50 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0007",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (50 MVAr) - Fundações - Forma e Armadura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0004",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Barra (50 MVAr) - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0005",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (63,3 MVAr) - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0008",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (63,3 MVAr) - Dimensionais e Esforços",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0009",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (63,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0010",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (63,3 MVAr) - Fundações - Forma e Armadura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0006",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (63,3 MVAr) - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0007",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Memória de Cálculo Estrutural",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0011",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Dimensionais e Esforços",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0012",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0013",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Fundações - Forma e Armadura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0008",
+    "descricao": "Parede Corta Fogo - Reator Monofásico Linha (83,3 MVAr) - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0014",
+    "descricao": "Caixa Separadora de Água e Óleo S.A. - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0012",
+    "descricao": "Caixa Separadora de Água e Óleo - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0023",
+    "descricao": "Caixa Separadora de Água e Óleo - Fundações - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIMC-0013",
+    "descricao": "Caixa Separadora de Água e Óleo (CSAO52) - Fundações - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0024",
+    "descricao": "Caixa Separadora de Água e Óleo (CSAO52) - Fundações - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0017",
+    "descricao": "Locação dos Extintores no Pátio - Planta",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0018",
+    "descricao": "Proteção Contra Incêndio no Pátio - Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PILI-0001",
+    "descricao": "Proteção Contra Incêndio no Pátio- Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0019",
+    "descricao": "Proteção Contra Incêndio - Casa de Comando - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-PIDE-0020",
+    "descricao": "Projetos AVCB",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-11-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-A-CCDE-0001",
+    "descricao": "Casa de Comando - Arquitetônico - Planta Baixa",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-A-CCDE-0002",
+    "descricao": "Casa de Comando - Arquitetônico - Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-A-CCDE-0003",
+    "descricao": "Casa de Comando - Arquitetônico - Elevações e Fachadas",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-A-CCDE-0004",
+    "descricao": "Casa de Comando - Arquitetônico - Esquadrias e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-A-CCDE-0005",
+    "descricao": "Casa de Comando - Arquitetônico - Planta de Cobertura",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-A-CCDE-0006",
+    "descricao": "Casa de Comando - Arquitetônico - Piso Elevado",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0001",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Fundações",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0002",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Vigas de Cobertura e Baldrame",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0003",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Lajes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0004",
+    "descricao": "Casa de Comando - Estrutural - Lajes de Piso e Detalhes de Alvenaria - Formas e Armaduras",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCMC-0001",
+    "descricao": "Casa de Comando - Estrutural - Lajes de Piso - Memorial de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0005",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Placas de Fechamento",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0006",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Pilares",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0007",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Plantas e Cortes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCMC-0002",
+    "descricao": "Casa de Comando - Estrutural - Pré-Moldado - Memória de Cálculo",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-07-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0015",
+    "descricao": "Piso elevado - Planta e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2025-02-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0008",
+    "descricao": "Casa de Comando - Instalações Hidrossanitárias - Plantas, Isométrico e Detalhes",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0009",
+    "descricao": "Casa de Comando - Instalações Hidrossanitárias - Sistema de Tratamento de Esgoto",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0010",
+    "descricao": "Casa de Comando - Instalações Hidrossanitárias - Ligação do Sistema",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCLI-0001",
+    "descricao": "Casa de Comando - Instalações Hidrossanitárias - Lista de Materiais",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-05-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0014",
+    "descricao": "Casa de Comando - Instalações Hidrossanitárias - Captação e Cisterna",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-10-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0011",
+    "descricao": "Casa de Comando  - Rede de Média Tensão - Diagrama Unifilar",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0012",
+    "descricao": "Casa de Comando  - Rede de Média Tensão - Projeto de Expansão",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCDE-0013",
+    "descricao": "Casa de Comando  - Rede de Média Tensão - S. E. Abaixadora de Energia 300 kVA - 15 kV",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CCGE-0001",
+    "descricao": "Casa de Comando  - Rede de Média Tensão - Carta de Deferimento de Conformidade",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-L-ENT-LIC-PJ-UE-0001",
+    "descricao": "Canteiro de Obra - Arquitetônico",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-04-17"
+  },
+  {
+    "codigoEngie": "ABSE-POT-L-ENT-LIC-PJ-UE-0002",
+    "descricao": "Canteiro de Obra - Hidrossanitário",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-04-17"
+  },
+  {
+    "codigoEngie": "ABSE-POT-L-ENT-LIC-PJ-UE-0003",
+    "descricao": "Canteiro de Obra - Prevenção Contra Incêndio",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-04-17"
+  },
+  {
+    "codigoEngie": "ABSE-POT-L-ENT-LIC-PJ-UE-0004",
+    "descricao": "Canteiro de Obra - SPDA",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-11-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-CODE-0003",
+    "descricao": "Canteiro de Obra - Projeto Elétrico",
+    "disciplina": "CIVIL",
+    "dataPrevista": "2024-09-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-L-ENT-LIC-MD-UE-0001",
+    "descricao": "Canteiro de Obra - Memorial Descritivo",
+    "disciplina": "CIVIL/LIC",
+    "dataPrevista": "2024-05-03"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0001",
+    "descricao": "Planta de Localização",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0002",
+    "descricao": "Arranjo dos Equipamentos - Setores 500kV/230kV - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRMC-0001",
+    "descricao": "Dimensionamento dos Barramentos - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0003",
+    "descricao": "Arranjo Físico - Setor 500 kV - Planta Parcial",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-04-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0004",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte A2",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0005",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte B2",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0006",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte C2",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0007",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte D2",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0008",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte E2",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0009",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte F2",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0010",
+    "descricao": "Arranjo Físico - Setor 500 kV - Corte G2 e H2 (Barras I e II)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFLI-0001",
+    "descricao": "Arranjo Físico - Setor 500 kV - Lista de Materiais de Barramento",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFLI-0002",
+    "descricao": "Arranjo Físico - Setor 500 kV - Lista de Materiais de Barramento (EDTE)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-09"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFLI-0006",
+    "descricao": "Arranjo Físico - Setor 500 kV - Lista de Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFDE-0001",
+    "descricao": "Setor 500 kV - Conjunto de Ferragens em Aço Forjado - Cadeias de Ancoragem - Detalhes de Montagem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-10"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFDE-0002",
+    "descricao": "Setor 500 kV - Conjunto de Ferragens em Aço Forjado - Cadeias de Suspensão - Detalhes de Montagem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-10"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFDE-0003",
+    "descricao": "Setor 500 kV - Conjunto de Ferragens para Cabos Para-raios - Detalhes de Montagem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-10"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0018",
+    "descricao": "Arranjo Eletromecânico – Cortes H1-H1, I1-I1, K1-K1, L1-L1, M1-M1 E U1-U1",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-01-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0019",
+    "descricao": "Corte U-U",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-03-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0001",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Planta - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0002",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Cortes - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0003",
+    "descricao": "Requisito para Pórtico - Setor 500kV - Planta, Vistas e Esquemas de Cargas",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESLI-0001",
+    "descricao": "Estruturas - Setor 500 kV - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESMC-0001",
+    "descricao": "Esforços Mecânicos - Setor 500 kV - Pórticos - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CBMC-0001",
+    "descricao": "Esticamento dos Cabos Condutores e Para-Raios - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0004",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para TC, TPC, PR e IP - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0005",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - IP Barra de Transferência - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0006",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para Seccionadores EVL - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0007",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para Seccionadores SPV - Dimensional e Esforços - Com Lâmina de Terra",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0008",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte para Seccionadores SPV - Dimensional e Esforços - Sem Lâmina de Terra",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0009",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Bobinas de Bloqueio - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0010",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suportes para Equipamento de Neutro - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESLI-0002",
+    "descricao": "Estruturas Metalicas - Setor 500 kV - Lista de Materiais - Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESMC-0002",
+    "descricao": "Esforços Mecânicos - Equipamentos - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0011",
+    "descricao": "Arranjo Físico - Serviço Auxiliar - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFLI-0007",
+    "descricao": "Arranjo Físico - Serviço Auxiliar - Lista de Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFLI-0003",
+    "descricao": "Arranjo Físico - Serviço Auxiliar - Lista de Cabos e Acessórios MT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFMC-0001",
+    "descricao": "Arranjo Físico - Serviço Auxiliar - Cabos de Média Tensão - Memória de cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0013",
+    "descricao": "Arranjo Físico - Fechamento de Neutro (83,3 MVAr) - Planta e Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0014",
+    "descricao": "Arranjo Físico - Fechamento de Neutro (63,3 MVAr) - Planta e Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-05-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0017",
+    "descricao": "Arranjo Físico - Fechamento de Neutro (50 MVAr) - Planta e Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFLI-0004",
+    "descricao": "Arranjo Físico - Fechamento de Neutro - Lista de Equipamentos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFLI-0005",
+    "descricao": "Arranjo Físico - Fechamento de Neutro - Lista de Materiais de Barramento",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0015",
+    "descricao": "SPDA - Setores 500kV e 230kV - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFDE-0016",
+    "descricao": "Arranjo - Blindagem - Planta e Cortes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0011",
+    "descricao": "Estruturas Concreto - Setor 500 kV - Blindagem - Dimensional e Esforços",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESLI-0003",
+    "descricao": "Arranjo - Blindagem - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-AFMC-0002",
+    "descricao": "SPDA - Setores 500kV e 230kV - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATDE-0001",
+    "descricao": "Rede de Terra - Setores 500kV/230kV - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATDE-0002",
+    "descricao": "Malha de Aterramento - Setor 500 kV - Planta Parcial",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATMC-0001",
+    "descricao": "Rede de Terra - Setores 500kV e 230kV - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATMC-0002",
+    "descricao": "Malha de Aterramento - Setor 500kV - Derivações - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-23"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATLI-0001",
+    "descricao": "Malha de Aterramento - Setor 500 kV - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-07"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-MSRE-0001",
+    "descricao": "Relatório de Medições de Resistividade",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CNDE-0001",
+    "descricao": "Dutos e Canaletas - Setores 500kV e 230kV - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CNDE-0002",
+    "descricao": "Dutos e Canaletas - Setores 500kV - Planta Parcial",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CNLI-0001",
+    "descricao": "Via de Cabos - Setor 500 kV - Eletrodutos de Pátio - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CNDE-0003",
+    "descricao": "Via de Cabos - Infraestrutura para F.O - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CNLI-0002",
+    "descricao": "Via de Cabos - Infraestrutura para F.O - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-06-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0001",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator Monofásico Barra (50 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0002",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator Monofásico Linha (63,3 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0003",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator Monofásico Linha (83,3 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0004",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Cubículo Comum RL  (63,3 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0005",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Cubículo Comum RL  (83,3 MVAr)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0006",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Cubículo Comum RB (50 MVar)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0007",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Conjunto de Pórticos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0008",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Disjuntor",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0009",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador SPV C/LT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0010",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador SPV S/LT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0011",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador EVL S/LT",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0012",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Transformador de Corrente",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0013",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Transformador de Potencial Capacitivo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0014",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Para-Raios",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0015",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Isolador de Pedestal",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0016",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Bobina de Bloqueio",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0018",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Barra de Transferência",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0019",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Colunas para barra de Transferência",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTLI-0001",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0020",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares - GMG",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0021",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares - TSA",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0022",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares - Cubículo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTLI-0003",
+    "descricao": "Detalhes de Instalação - Serviços Auxiliares -  Lista de Materias",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0023",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Reator de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0024",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - TC de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0025",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - IP de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0026",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - PR de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0027",
+    "descricao": "Detalhes de Instalação - Setor 500 kV - Seccionador de Neutro",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTLI-0002",
+    "descricao": "Detalhes de Instalação - Equipamentos de Neutro - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-04"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0028",
+    "descricao": "Detalhes de Instalação - Geral - Canaletas",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0029",
+    "descricao": "Detalhes de Instalação - Geral - Cercas",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0030",
+    "descricao": "Detalhes de Instalação - Geral - Cercas e Portões (Neutro)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0031",
+    "descricao": "Detalhes de Instalação - Geral - Estrutura para Blindagem",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTDE-0032",
+    "descricao": "Detalhes de Instalação - Geral - Caixas de Distribuição do Pátio",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-02-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-DTLI-0004",
+    "descricao": "Detalhes de Instalação - Geral - Lista de Materias",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-09-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0014",
+    "descricao": "Estruturas Metálicas - Suporte para Projetores de Iluminação",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0015",
+    "descricao": "Estruturas Metálicas - Suporte para Tomadas CA / CC e Caixa de Iluminação",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESLI-0004",
+    "descricao": "Estruturas Metálicas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-11-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ILDE-0001",
+    "descricao": "Iluminação e Tomadas Externas - Setores 500kV e 230kV - Planta Geral",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ILDE-0002",
+    "descricao": "Iluminação e Tomadas Externas - Setor 500kV - Planta Parcial",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ILDE-0003",
+    "descricao": "Iluminação e Tomadas Externas - Diagramas Elétricos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ILDE-0004",
+    "descricao": "Iluminação e Tomadas Externas - Caixa de Interligação da Iluminação",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ILDE-0005",
+    "descricao": "Iluminação e Tomadas Externas - Detalhes de Instalação",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ILMC-0001",
+    "descricao": "Iluminação e Tomadas Externas - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ILLI-0001",
+    "descricao": "Iluminação e Tomadas Externas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0001",
+    "descricao": "Instalações Prediais - Disposição de Painéis - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0002",
+    "descricao": "Instalações Prediais - Suporte para Paineis - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0001",
+    "descricao": "Instalações Prediais - Suporte para Paineis - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0003",
+    "descricao": "Instalações Prediais - Aterramento - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0002",
+    "descricao": "Instalações Prediais - Aterramento - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0004",
+    "descricao": "Instalações Prediais - Climatização - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-15"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0003",
+    "descricao": "Instalações Prediais - Climatização - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-15"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCMC-0001",
+    "descricao": "Instalações Prediais - Climatização - Memória de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-15"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0005",
+    "descricao": "Instalações Prediais - Eletrodutos Embutidos - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0004",
+    "descricao": "Instalações Prediais - Eletrodutos Embutidos - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0006",
+    "descricao": "Instalações Prediais - Interligação de Fibra Óptica - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-14"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0005",
+    "descricao": "Instalações Prediais - Interligação de Fibra Óptica - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-10-14"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0007",
+    "descricao": "Instalações Prediais - Iluminação e Tomadas - Planta",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0008",
+    "descricao": "Instalações Prediais - Iluminação e Tomadas - Diagramas Elétricos",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0009",
+    "descricao": "Instalações Prediais - Iluminação e Tomadas - Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCMC-0002",
+    "descricao": "Instalações Prediais - Iluminação e Tomadas - Memorial de Cálculo",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0006",
+    "descricao": "Instalações Prediais - Iluminação e Tomadas - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0010",
+    "descricao": "Instalações Prediais - SPDA - Planta e Elevações",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0011",
+    "descricao": "Instalações Prediais - SPDA - Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0007",
+    "descricao": "Instalações Prediais - SPDA - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2025-04-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0012",
+    "descricao": "Instalações Prediais - SDAI - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0008",
+    "descricao": "Instalações Prediais - SDAI - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-08-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0013",
+    "descricao": "Instalações Prediais - Casa de controle - Disposição de Painéis (Casa Neoenergia)",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCDE-0014",
+    "descricao": "Instalações Prediais - Infraestrutura para CFTV - Planta e Detalhes",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCLI-0009",
+    "descricao": "Instalações Prediais - Infraestrutura para CFTV - Lista de Materiais",
+    "disciplina": "EMEC",
+    "dataPrevista": "2024-07-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DUDE-0001",
+    "descricao": "Diagrama Unifilar Simplificado - Setor 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-03-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DUDE-0002",
+    "descricao": "Diagrama Unifilar de Serviços Auxiliares Corrente Alternada - 13,8kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-05-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DUDE-0003",
+    "descricao": "Diagrama Unifilar - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DUDE-0004",
+    "descricao": "Diagrama Unifilar - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DFDE-0001",
+    "descricao": "Diagrama Funcional - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DFDE-0002",
+    "descricao": "Diagrama Funcional - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-TSMC-0001",
+    "descricao": "Memória de Cálculo - TSA e GMG 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-05-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-BBMC-0001",
+    "descricao": "Memória de Cálculo - Bateria e Retificador 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-05-27"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-CUMC-0001",
+    "descricao": "Memória de Cálculo - Cubículo blindado 13,8kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-11-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-TCES-0001",
+    "descricao": "Estudo de Saturação TCs",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-06-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DCDE-0001",
+    "descricao": "Diagrama Construtivo - Painel Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DCDE-0002",
+    "descricao": "Diagrama Construtivo - Painel Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-07-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LFLI-0001",
+    "descricao": "Lista de Fiação - Painel Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LFLI-0002",
+    "descricao": "Lista de Fiação - Painel Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0001",
+    "descricao": "Lista de Cabos - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0002",
+    "descricao": "Lista de Cabos - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0003",
+    "descricao": "Lista de Cabos - Controle Serviços Auxiliares CA e CC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0004",
+    "descricao": "Lista de Cabos - Seção GZ - Reator de Barra 7REGZ 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0005",
+    "descricao": "Lista de Cabos - Seção HX - LT Medeiros Neto II C2 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0006",
+    "descricao": "Lista de Cabos - Seção HY - Disjuntor Central 752HY 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0007",
+    "descricao": "Lista de Cabos - Seção HX - LT Medeiros Neto II C2 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0008",
+    "descricao": "Lista de Cabos - Seção IY - Disjuntor Central 752IY 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0009",
+    "descricao": "Lista de Cabos Ópticos",
+    "disciplina": "ELET",
+    "dataPrevista": "2025-07-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0010",
+    "descricao": "Lista de Cabos - Proteção de Barra 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCMC-0001",
+    "descricao": "Memória de Cálculo - Cabos de controle, força e trip",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0011",
+    "descricao": "Painel Interface NEOENERGIA - PINT2 - Lista de Cabos - Etapa ENGIE",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0012",
+    "descricao": "SE Poções III - Lista de Cabos Painel da LT Medeiros Neto 2 + Reator",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0013",
+    "descricao": "SE Poções III - Lista de Cabos Painel do Vão Central - PPC-VY1-GY",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0014",
+    "descricao": "SE Poções III - Lista de Cabos Painel de Controle de Serviços Auxiliares - PPC-CSA-01",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-LCLI-0015",
+    "descricao": "SE Poções III - Lista de cabos - Telecomunicações",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-08"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0001",
+    "descricao": "Diagrama de Interligação - Serviços Auxiliares 380/220VCA",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0002",
+    "descricao": "Diagrama de Interligação - Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0003",
+    "descricao": "Diagrama de Interligação - Controle Serviços Auxiliares 125VCC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0004",
+    "descricao": "Diagrama de Interligação - Seção GZ - Reator de Barra 7REGZ 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0005",
+    "descricao": "Diagrama de Interligação - Seção HX - LT Medeiros Neto II C2 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0006",
+    "descricao": "Diagrama de Interligação - Seção HY - Disjuntor Central 752HY 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0007",
+    "descricao": "Diagrama de Interligação - Seção IY - LT Morro do Chapéu II C2 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0008",
+    "descricao": "Diagrama de Interligação - Seção IY - Disjuntor Central 752IY 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0009",
+    "descricao": "Diagrama de Interligação - Painel IHM",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0010",
+    "descricao": "Diagrama de Interligação - Telecomunicações",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0011",
+    "descricao": "Diagrama de Interligação - Painel de Interface",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0012",
+    "descricao": "Diagrama de Interligação - Painel QPCSA-2 - CB7/CB8/CB9/CB10/CB11/CB12",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DFDE-0003",
+    "descricao": "Quadro de Proteção e Controle de Serviços Auxiliares - QPCSA-2",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0013",
+    "descricao": "Diagrama de Interligação - Proteção de Barras 500kV",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0014",
+    "descricao": "Diagrama de Interligação - Painel de Interface QINT1",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0015",
+    "descricao": "Diagrama de Interligação - Painel de Interface PINT1",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0016",
+    "descricao": "SE Poções III - Diagrama de Interligação Painel da LT Medeiros Neto 2 + Reator",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0017",
+    "descricao": "SE Poções III - Diagrama de Interligação Painel do Vão Central - PPC-VY1-CY",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0018",
+    "descricao": "SE Poções III - Diagrama de Interligação Serviços Auxiliares CC",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0019",
+    "descricao": "SE Poções III - Diagrama de Interligação Painel de Controle de Serviços Auxiliares - PPC-CSA-01",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-DIDE-0021",
+    "descricao": "Diagrama de Interligação - Painel PPC-INT-01",
+    "disciplina": "ELET",
+    "dataPrevista": "2024-08-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSMA-0001",
+    "descricao": "Transformador de Serviços Auxiliares - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSDE-0001",
+    "descricao": "Transformador de Serviços Auxiliares - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSFD-0001",
+    "descricao": "Transformador de Serviços Auxiliares - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSDE-0002",
+    "descricao": "Transformador de Serviços Auxiliares - Esquema elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSFD-0002",
+    "descricao": "Transformador de Serviços Auxiliares - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSPI-0001",
+    "descricao": "Transformador de Serviços Auxiliares - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSRT-0001",
+    "descricao": "Transformador de Serviços Auxiliares - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSMA-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2025-03-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSDE-0003",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2025-03-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSFD-0003",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2025-03-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSDE-0004",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Esquema elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2025-03-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSFD-0004",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2025-03-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSPI-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2025-03-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-TSRT-0002",
+    "descricao": "Transformador de Serviços Auxiliares (TSA 1) - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2025-03-28"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-GMMA-0001",
+    "descricao": "Grupo Motor Gerador - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-GMDE-0001",
+    "descricao": "Grupo Motor Gerador - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-GMFD-0001",
+    "descricao": "Grupo Motor Gerador - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-GMDE-0002",
+    "descricao": "Grupo Motor Gerador - Esquema Elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-GMFD-0002",
+    "descricao": "Grupo Motor Gerador - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-GMPI-0001",
+    "descricao": "Grupo Motor Gerador - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-GMRT-0001",
+    "descricao": "Grupo Motor Gerador - Relatório de Teste",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-07-18"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBMA-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBDE-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBFD-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBPI-0001",
+    "descricao": "Banco de Baterias 125 Vcc - PIT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBRT-0001",
+    "descricao": "Banco de Baterias 125 Vcc - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBMA-0002",
+    "descricao": "Retificador 125 Vcc - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBDE-0002",
+    "descricao": "Retificador 125 Vcc - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBFD-0002",
+    "descricao": "Retificador 125 Vcc - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBDE-0003",
+    "descricao": "Retificador 125 Vcc - Esquema Elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBFD-0003",
+    "descricao": "Retificador 125 Vcc - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBPI-0002",
+    "descricao": "Retificador 125 Vcc - PlT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BBRT-0002",
+    "descricao": "Retificador 125 Vcc - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CUMA-0001",
+    "descricao": "Cubículo de Média Tensão - Manual de Instruções",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CUDE-0001",
+    "descricao": "Cubículo de Média Tensão - Dimensional",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CUFD-0001",
+    "descricao": "Cubículo de Média Tensão - Placa de Identificação",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CUDE-0002",
+    "descricao": "Cubículo de Média Tensão - Esquema Elétrico",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CUFD-0002",
+    "descricao": "Cubículo de Média Tensão - Folha de Dados Técnicos",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CUPI-0001",
+    "descricao": "Cubículo de Média Tensão - PlT - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CURT-0001",
+    "descricao": "Cubículo de Média Tensão - Relatório de Testes",
+    "disciplina": "EMEC/EQUIP",
+    "dataPrevista": "2024-08-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-CJDE-0001",
+    "descricao": "Caixa de Junção TPs 3 Enrolamentos",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-09-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-CJDE-0002",
+    "descricao": "Caixa de Junção TCs 6 Enrolamentos",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-09-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-E-CDDE-0001",
+    "descricao": "Caixa de Distribuição CA",
+    "disciplina": "ELET/EQUIP",
+    "dataPrevista": "2024-09-05"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-GEPL-0001",
+    "descricao": "Plano Geral da Qualidade",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-COPR-0001",
+    "descricao": "Mobilização e Desmobilização da Obra",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-COPR-0002",
+    "descricao": "Canteiro de Obra",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-SOPR-0001",
+    "descricao": "Sondagem",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-TOPR-0001",
+    "descricao": "Levantamento Topográfico",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-TOPR-0002",
+    "descricao": "Supressão",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-TMPR-0001",
+    "descricao": "Terraplenagem",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-DRPR-0001",
+    "descricao": "Drenagem",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-GEPR-0001",
+    "descricao": "Escavação e Reaterro",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-GEPR-0002",
+    "descricao": "Fôrmas para Concreto Armado",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-GEPR-0003",
+    "descricao": "Armadura para Estrutura de Concreto",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-GEPR-0004",
+    "descricao": "Concretagem",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-FUPR-0001",
+    "descricao": "Fundações",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-CNPR-0001",
+    "descricao": "Canaletas e Eletrodutos para Cabos",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-PRPR-0001",
+    "descricao": "Lançamento e Nivelamento de Cabos Para-Raios",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-PRPR-0002",
+    "descricao": "Blindagem",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-BRPR-0001",
+    "descricao": "Lançamento de Cabos (Para-Raios, OGPW e Condutor)",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-BRPR-0002",
+    "descricao": "Barramento Área Energizada",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-BRPR-0003",
+    "descricao": "Barramento Área Não Energizada",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-MTPR-0001",
+    "descricao": "Montagem de Estruturas",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-MTPR-0002",
+    "descricao": "Montagem de Equipamentos",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-ATPR-0001",
+    "descricao": "Malha Terra",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-CBPR-0001",
+    "descricao": "Cablagem",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-GEPR-0011",
+    "descricao": "Montagem de Rede de Média e Baixa Tensão",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-Q-PAPR-0001",
+    "descricao": "Painéis Serviços Auxiliares, SPCS e Telecom",
+    "disciplina": "QUAL",
+    "dataPrevista": ""
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0017",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Entrada de Linha - Colunas - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0018",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Entrada de Linha - Vigas - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0019",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Entrada de Linha - Gabaritos e Chumbadores - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESMC-0003",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Intermediários - Memória de Cálculo",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESRE-0001",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Relatório de Inspeção",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESRE-0002",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Chumbadores - Relatório de Inspeção",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-07-24"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESPI-0001",
+    "descricao": "Estruturas Metálicas – Setor 500 kV - Pórticos - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0020",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0021",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Gabaritos e Chumbadores - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESMC-0004",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Memória de Cálculo",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESRE-0003",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Relatório de Inspeção",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESLI-0007",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Lista de Chumbadores",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESRE-0004",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Chumbadores - Relatório de Inspeção",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESRE-0005",
+    "descricao": "Estruturas Metálicas - Fechamento de Neutro - Relatório de Inspeção",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-08-12"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESPI-0002",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos - Chumbadores - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESPI-0003",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESPI-0004",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos - Chumbadores - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESPI-0005",
+    "descricao": "Estruturas Metálicas - Fechamento de Neutro - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0023",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Intermediários - Colunas - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0024",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Intermediários - Vigas - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0025",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Intermediários - Gabaritos e Chumbadores - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESLI-0008",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Lista de Chumbadores",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESMC-0005",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Pórticos Entrada de linha - Memória de Cálculo",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESMC-0006",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Memória de Cálculo",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0026",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ESDE-0027",
+    "descricao": "Estruturas Metálicas - Setor 500 kV - Suporte de Equipamentos de Neutro - Gabaritos e Chumbadores - Detalhes Construtivos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-12-22"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-ESDE-0001",
+    "descricao": "Escada Disjuntor - Setor 500 kV – Detalhes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-12-20"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRET-0001",
+    "descricao": "Cabos de Alumínio - Finch - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRPI-0001",
+    "descricao": "Cabos de Alumínio - Finch - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRRE-0001",
+    "descricao": "Cabos de Alumínio - Finch - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRET-0002",
+    "descricao": "Cabos de Alumínio - Bluejay e Ruddy - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRPI-0004",
+    "descricao": "Cabos de Alumínio - Bluejay e Ruddy - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRRE-0004",
+    "descricao": "Cabos de Alumínio - Bluejay e Ruddy - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-PRET-0001",
+    "descricao": "Cabos de Aço - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-PRPI-0001",
+    "descricao": "Cabos de Aço - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-PRRE-0001",
+    "descricao": "Cabos de Aço - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATET-0001",
+    "descricao": "Cabos de Cobre Nu - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATPI-0001",
+    "descricao": "Cabos de Cobre Nu - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-ATRE-0001",
+    "descricao": "Cabos de Cobre Nu - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-29"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFDE-0004",
+    "descricao": "Isoladores de Pedestal - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFPI-0001",
+    "descricao": "Isoladores de Pedestal - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFRE-0001",
+    "descricao": "Isoladores de Pedestal - Relatórios de Ensaios de Tipo",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFRT-0001",
+    "descricao": "Isoladores de Pedestal - Relatório de Ensaios de Rotina",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRPI-0002",
+    "descricao": "Isoladores de Disco - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRRE-0002",
+    "descricao": "Isoladores de Disco - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRCD-0001",
+    "descricao": "Isoladores de Disco - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-15"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRPI-0003",
+    "descricao": "Tubos de Alumínio - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-BRRE-0003",
+    "descricao": "Tubos de Alumínio - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFDE-0005",
+    "descricao": "Ferragens de Cadeia - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFPI-0002",
+    "descricao": "Ferragens de Cadeia - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-IFRE-0002",
+    "descricao": "Ferragens de Cadeia - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CTDE-0001",
+    "descricao": "Conectores de Alumínio - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CTPI-0001",
+    "descricao": "Conectores de Alumínio - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CTRT-0001",
+    "descricao": "Conectores de Alumínio - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-09-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CTDE-0002",
+    "descricao": "Conectores de Aterramento - Caderno de Desenhos",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CTPI-0002",
+    "descricao": "Conectores de Aterramento - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CTRE-0002",
+    "descricao": "Conectores de Aterramento - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-01"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCPI-0001",
+    "descricao": "Suporte de Painéis - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CCRE-0001",
+    "descricao": "Suporte de Painéis - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-11-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-PAPI-0001",
+    "descricao": "Painéis de Serviços Auxiliares- Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-PARE-0001",
+    "descricao": "Painéis de Serviços Auxiliares- Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-04-11"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CXPI-0001",
+    "descricao": "Caixas de Iluminação - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CXRE-0001",
+    "descricao": "Caixas de Iluminação - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CXPI-0002",
+    "descricao": "Caixas de TCs - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CXRE-0002",
+    "descricao": "Caixas de TCs - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CXPI-0003",
+    "descricao": "Caixas de TPs - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CXRE-0003",
+    "descricao": "Caixas de TPs - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2024-10-02"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CDDE-0002",
+    "descricao": "Quadros de Distribuição - Detalhes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-05-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CDPI-0001",
+    "descricao": "Quadros de Distribuição - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-05-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CDRE-0001",
+    "descricao": "Quadros de Distribuição - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-05-26"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPPI-0001",
+    "descricao": "Parede Corta-Fogo - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPRE-0001",
+    "descricao": "Parede Corta-Fogo - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-09-16"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPPI-0002",
+    "descricao": "Casa de Comando - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPRE-0002",
+    "descricao": "Casa de Comando - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-21"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPPI-0003",
+    "descricao": "Caixa Separadora de Água e Óleo - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPRE-0003",
+    "descricao": "Caixa Separadora de Água e Óleo - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-09-30"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPPI-0004",
+    "descricao": "Canaletas - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPRE-0004",
+    "descricao": "Canaletas - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2024-10-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPDE-0001",
+    "descricao": "Relatório de Estrutura de Concreto (Poste SPDA) - Caderno Dimensional",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-02-07"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPMC-0001",
+    "descricao": "Estrutura de Concreto (Poste SPDA) - Memória de Cálculo",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-03-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPPI-0005",
+    "descricao": "Estrutura de Concreto (Poste SPDA) - Plano de Inspeção e Testes",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-03-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-C-EPRE-0005",
+    "descricao": "Estrutura de Concreto (Poste SPDA) - Relatório de Ensaios",
+    "disciplina": "CIVIL/SUPR",
+    "dataPrevista": "2025-03-25"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CBET-0001",
+    "descricao": "Cabos de MT, Força e Controle - Dimensional",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-06-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CBPI-0001",
+    "descricao": "Cabos de MT, Força e Controle - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-06-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CBRE-0001",
+    "descricao": "Cabos de MT, Força e Controle - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-06-13"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CBPI-0002",
+    "descricao": "Cabo de Instrumentação - Plano de Inspeção e Testes",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-07-31"
+  },
+  {
+    "codigoEngie": "ABSE-POT-ENT-M-CBRE-0002",
+    "descricao": "Cabo de Instrumentação - Relatório de Ensaios",
+    "disciplina": "EMEC/SUPR",
+    "dataPrevista": "2025-07-31"
+  }
+]

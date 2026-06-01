@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PED — SE Assis
 
-## Getting Started
+Dashboard de monitoramento da Planilha de Engenharia de Documentos (PED) da subestação SE Assis — ENGIE / ENGETECNICA.
 
-First, run the development server:
+## Como rodar
 
 ```bash
+cd ped-dashboard
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse: http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Como atualizar o export do GED
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. No sistema GED, exporte a **Planilha de Documentos** do projeto Asa Branca em formato `.xls` ou `.xlsx`
+2. No dashboard, clique em **Atualizar Dados** no menu lateral
+3. Arraste o arquivo exportado para a área de upload (ou clique para selecionar)
+4. Os dados são processados no browser e salvos no `localStorage` — persistem entre sessões
 
-## Learn More
+## Estrutura do projeto
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+  page.tsx          Dashboard principal com 4 gráficos e KPIs
+  tabela/page.tsx   Tabela detalhada com filtros e exportação CSV
+  upload/page.tsx   Upload do export do GED
+components/
+  dashboard/        KPICards, StatusDonut, AvancoDisciplina, BarrasEmpilhadas, CurvaS
+  tabela/           TabelaPED com filtros multi-select
+  Sidebar.tsx       Navegação lateral
+  PEDProvider.tsx   Context global com persistência localStorage
+lib/
+  types.ts          Interfaces e constantes de cores
+  parsers.ts        Leitura dos arquivos Excel (xlsx)
+  calculations.ts   Join, cálculo de status, KPIs, gráficos
+public/data/
+  base_fixa.json    Base de 983 documentos (gerada a partir do xlsx original)
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Lógica de status
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Situação/Etapa | Status |
+|---|---|
+| Conforme | Aprovado |
+| Liberado para execução | Liberado |
+| Conforme com Comentários | Aprovado c/ Coment. |
+| Não conforme / Devolvido | Reprovado |
+| Em análise / Pela concessionária | Em Análise |
+| Em revisão / Em rascunho / Aguardando nova versão | Em Revisão |
+| Cancelado | Cancelado |
+| Sem match no export | Não Emitido |
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**% Avanço** = (Aprovado + Liberado + Aprovado c/ Coment.) / Total × 100
