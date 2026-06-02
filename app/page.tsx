@@ -13,6 +13,7 @@ import ComparativoObras from '@/components/dashboard/ComparativoObras'
 import Responsaveis from '@/components/dashboard/Responsaveis'
 import PrevisaoConclusao from '@/components/dashboard/PrevisaoConclusao'
 import MetasDisciplina from '@/components/dashboard/MetasDisciplina'
+import AnaliseMatriz from '@/components/dashboard/AnaliseMatriz'
 import { CalendarDays, AlertCircle, Plus, MapPin, Monitor } from 'lucide-react'
 import Link from 'next/link'
 
@@ -129,6 +130,9 @@ export default function DashboardPage() {
           projectId={activeProject.id}
         />
       </div>
+
+      {/* Análise Matricial — Subestação × Disciplina */}
+      <AnaliseMatriz documentos={activeProject.documentos} obras={obras} />
     </div>
   )
 }

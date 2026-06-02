@@ -192,6 +192,89 @@ export function calcularPrevisaoConclusao(docs: DocumentoMerged[]): {
   return { velocidade, diasRestantes, dataEstimada, aprovados, total }
 }
 
+// ─── Análise Matricial (Subestação × Disciplina × Status) ────────────────────
+
+export interface MatrizRow {
+  obraCodigo: string
+  obraNome: string
+  disciplina: string        // agrupada
+  previsto: number
+  emitido: number
+  emAnalise: number
+  emRevisao: number
+  reprovado: number
+  aprovadoComent: number
+  aprovado: number
+  liberado: number
+  cancelado: number
+}
+
+export interface MatrizTotais {
+  previsto: number
+  emitido: number
+  emAnalise: number
+  emRevisao: number
+  reprovado: number
+  aprovadoComent: number
+  aprovado: number
+  liberado: number
+  cancelado: number
+}
+
+export function calcularMatriz(
+  docs: DocumentoMerged[],
+  obraNomes: Record<string, string> = {}
+): { rows: MatrizRow[]; totais: MatrizTotais } {
+  const map = new Map<string, MatrizRow>()
+
+  for (const doc of docs) {
+    const obra = doc.obraCodigo || 'N/A'
+    const disc = groupDisciplina(doc.disciplina)
+    const key = `${obra}||${disc}`
+
+    if (!map.has(key)) {
+      map.set(key, {
+        obraCodigo: obra,
+        obraNome: obraNomes[obra] ?? obra,
+        disciplina: disc,
+        previsto: 0, emitido: 0, emAnalise: 0, emRevisao: 0,
+        reprovado: 0, aprovadoComent: 0, aprovado: 0, liberado: 0, cancelado: 0,
+      })
+    }
+
+    const row = map.get(key)!
+    row.previsto++
+    if (doc.export) row.emitido++
+
+    switch (doc.statusFinal) {
+      case 'Em Análise':          row.emAnalise++;     break
+      case 'Em Revisão':          row.emRevisao++;     break
+      case 'Reprovado':           row.reprovado++;     break
+      case 'Aprovado c/ Coment.': row.aprovadoComent++;break
+      case 'Aprovado':            row.aprovado++;      break
+      case 'Liberado':            row.liberado++;      break
+      case 'Cancelado':           row.cancelado++;     break
+    }
+  }
+
+  const rows = Array.from(map.values())
+    .sort((a, b) => a.obraCodigo.localeCompare(b.obraCodigo) || a.disciplina.localeCompare(b.disciplina))
+
+  const totais: MatrizTotais = rows.reduce((acc, r) => ({
+    previsto:       acc.previsto       + r.previsto,
+    emitido:        acc.emitido        + r.emitido,
+    emAnalise:      acc.emAnalise      + r.emAnalise,
+    emRevisao:      acc.emRevisao      + r.emRevisao,
+    reprovado:      acc.reprovado      + r.reprovado,
+    aprovadoComent: acc.aprovadoComent + r.aprovadoComent,
+    aprovado:       acc.aprovado       + r.aprovado,
+    liberado:       acc.liberado       + r.liberado,
+    cancelado:      acc.cancelado      + r.cancelado,
+  }), { previsto:0, emitido:0, emAnalise:0, emRevisao:0, reprovado:0, aprovadoComent:0, aprovado:0, liberado:0, cancelado:0 })
+
+  return { rows, totais }
+}
+
 export function calcularPorResponsavel(docs: DocumentoMerged[]) {
   const map = new Map<string, { pendentes: number; reprovados: number }>()
   for (const doc of docs) {
