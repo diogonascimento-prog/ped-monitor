@@ -48,6 +48,15 @@ export interface ExportMeta {
   projeto: string
 }
 
+export interface ExportHistoryEntry {
+  id: string
+  dataImport: string
+  dataImpressao: string
+  totalDocs: number
+  aprovados: number
+  avanco: number
+}
+
 export interface Project {
   id: string
   name: string          // nome do conjunto (ex: "SE Assis")
@@ -57,6 +66,9 @@ export interface Project {
   documentos: DocumentoMerged[]
   meta: ExportMeta | null
   lastUpdated: string | null
+  todasRevisoes: Record<string, DocumentoExport[]>  // codigoEngie -> all revisions sorted asc by version
+  exportHistory: ExportHistoryEntry[]
+  metas: Record<string, number>  // groupedDisciplina -> target %
 }
 
 export const STATUS_COLORS: Record<StatusFinal, string> = {

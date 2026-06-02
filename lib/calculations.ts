@@ -1,5 +1,6 @@
 import { DocumentoBase, DocumentoExport, DocumentoMerged, StatusFinal } from './types'
 import { getUltimaRevisao } from './parsers'
+import { groupDisciplina } from './disciplinas'
 
 export function calcularStatus(doc: DocumentoExport | undefined): StatusFinal {
   if (!doc) return 'Não Emitido'
@@ -58,8 +59,9 @@ export function calcularPorDisciplina(docs: DocumentoMerged[]) {
   const map = new Map<string, { total: number; aprovados: number; porStatus: Record<string, number> }>()
 
   for (const doc of docs) {
-    if (!map.has(doc.disciplina)) map.set(doc.disciplina, { total: 0, aprovados: 0, porStatus: {} })
-    const entry = map.get(doc.disciplina)!
+    const disc = groupDisciplina(doc.disciplina)
+    if (!map.has(disc)) map.set(disc, { total: 0, aprovados: 0, porStatus: {} })
+    const entry = map.get(disc)!
     entry.total++
     if (isAprovado(doc.statusFinal)) entry.aprovados++
     entry.porStatus[doc.statusFinal] = (entry.porStatus[doc.statusFinal] ?? 0) + 1
@@ -122,6 +124,85 @@ export function calcularCurvaS(docs: DocumentoMerged[]) {
     .map(([mes, count]) => {
       acumulado += count
       const [ano, m] = mes.split('-')
-      return { mes: `${meses[parseInt(m) - 1]}/${ano.slice(2)}`, count, acumulado }
+      return { mes: `${meses[parseInt(m) - 1]}/${ano.slice(2)}`, mesKey: mes, count, acumulado }
     })
+}
+
+export function calcularCurvaSPlanejada(baseFixa: DocumentoBase[]) {
+  const byMonth = new Map<string, number>()
+  for (const doc of baseFixa) {
+    if (!doc.dataPrevista) continue
+    // dataPrevista can be YYYY-MM-DD or DD/MM/YYYY
+    let key = ''
+    const isoMatch = doc.dataPrevista.match(/^(\d{4})-(\d{2})-\d{2}$/)
+    const brMatch = doc.dataPrevista.match(/^(\d{2})\/(\d{2})\/(\d{4})$/)
+    if (isoMatch) {
+      key = `${isoMatch[1]}-${isoMatch[2]}`
+    } else if (brMatch) {
+      key = `${brMatch[3]}-${brMatch[2]}`
+    }
+    if (key) byMonth.set(key, (byMonth.get(key) ?? 0) + 1)
+  }
+  const meses = ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez']
+  let acumulado = 0
+  return Array.from(byMonth.entries())
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([mes, count]) => {
+      acumulado += count
+      const [ano, m] = mes.split('-')
+      return { mes: `${meses[parseInt(m) - 1]}/${ano.slice(2)}`, mesKey: mes, count, acumulado }
+    })
+}
+
+export function calcularVelocidade(docs: DocumentoMerged[]): number {
+  const cutoff = new Date()
+  cutoff.setDate(cutoff.getDate() - 30)
+  let count = 0
+  for (const doc of docs) {
+    if (!doc.export || !isAprovado(doc.statusFinal)) continue
+    const match = doc.export.dataAlteracao.match(/(\d{2})\/(\d{2})\/(\d{4})/)
+    if (!match) continue
+    const d = new Date(`${match[3]}-${match[2]}-${match[1]}`)
+    if (d >= cutoff) count++
+  }
+  return count / 30
+}
+
+export function calcularPrevisaoConclusao(docs: DocumentoMerged[]): {
+  velocidade: number
+  diasRestantes: number | null
+  dataEstimada: string | null
+  aprovados: number
+  total: number
+} {
+  const aprovados = docs.filter(d => isAprovado(d.statusFinal)).length
+  const total = docs.length
+  const restam = total - aprovados
+  const velocidade = calcularVelocidade(docs)
+
+  if (velocidade <= 0 || restam <= 0) {
+    return { velocidade, diasRestantes: null, dataEstimada: null, aprovados, total }
+  }
+
+  const diasRestantes = Math.ceil(restam / velocidade)
+  const dataEst = new Date()
+  dataEst.setDate(dataEst.getDate() + diasRestantes)
+  const dataEstimada = dataEst.toLocaleDateString('pt-BR')
+
+  return { velocidade, diasRestantes, dataEstimada, aprovados, total }
+}
+
+export function calcularPorResponsavel(docs: DocumentoMerged[]) {
+  const map = new Map<string, { pendentes: number; reprovados: number }>()
+  for (const doc of docs) {
+    const resp = doc.export?.responsavel || 'Sem responsável'
+    if (!map.has(resp)) map.set(resp, { pendentes: 0, reprovados: 0 })
+    const e = map.get(resp)!
+    if (!isAprovado(doc.statusFinal)) e.pendentes++
+    if (doc.statusFinal === 'Reprovado') e.reprovados++
+  }
+  return Array.from(map.entries())
+    .map(([responsavel, data]) => ({ responsavel, ...data }))
+    .filter(r => r.pendentes > 0)
+    .sort((a, b) => b.pendentes - a.pendentes)
 }

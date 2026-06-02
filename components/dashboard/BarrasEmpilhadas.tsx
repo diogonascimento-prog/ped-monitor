@@ -7,6 +7,7 @@ import { DocumentoMerged, STATUS_COLORS, ALL_STATUS, StatusFinal } from '@/lib/t
 import { calcularPorDisciplina } from '@/lib/calculations'
 
 export default function BarrasEmpilhadas({ documentos }: { documentos: DocumentoMerged[] }) {
+  // calcularPorDisciplina already uses groupDisciplina internally
   const raw = calcularPorDisciplina(documentos)
   const data = raw.map(({ disciplina, porStatus }) => ({ disciplina, ...porStatus }))
   const statusPresentes = ALL_STATUS.filter(s =>

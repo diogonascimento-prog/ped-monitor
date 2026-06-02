@@ -86,6 +86,19 @@ export function parseExport(buffer: ArrayBuffer): {
   return { documentos, meta: { dataImpressao, projeto } }
 }
 
+/** Returns all revisions per document code, sorted ascending by version */
+export function getAllRevisoes(documentos: DocumentoExport[]): Record<string, DocumentoExport[]> {
+  const map: Record<string, DocumentoExport[]> = {}
+  for (const doc of documentos) {
+    if (!map[doc.codigoDocumento]) map[doc.codigoDocumento] = []
+    map[doc.codigoDocumento].push(doc)
+  }
+  for (const key of Object.keys(map)) {
+    map[key].sort((a, b) => compareVersao(a.versao, b.versao))
+  }
+  return map
+}
+
 // ─── Versão sort: 0A < 0B < 00 < 01 < 1A < 1B ────────────────────────────────
 // Regra: dentro do mesmo nível (dígito inicial), letras (rascunhos) < números (oficiais)
 function parseVersaoKey(v: string): [number, number, string] {

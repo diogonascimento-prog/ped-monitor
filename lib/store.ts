@@ -16,6 +16,7 @@ export interface PEDStore {
   updateObraNome: (projectId: string, obraCodigo: string, nome: string) => void
   deleteProject: (projectId: string) => void
   setActiveProject: (id: string) => void
+  updateMeta: (projectId: string, disciplina: string, meta: number) => void
 }
 
 export const PEDContext = createContext<PEDStore>({
@@ -29,6 +30,7 @@ export const PEDContext = createContext<PEDStore>({
   updateObraNome: () => {},
   deleteProject: () => {},
   setActiveProject: () => {},
+  updateMeta: () => {},
 })
 
 export const usePED = () => useContext(PEDContext)
@@ -53,5 +55,9 @@ export function makeProject(name: string, baseFixa: DocumentoBase[]): Project {
   const id = `proj_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`
   const obras = detectarObras(baseFixa)
   const documentos = mergeDocumentos(baseFixa, [])
-  return { id, name, obras, createdAt: new Date().toISOString(), baseFixa, documentos, meta: null, lastUpdated: null }
+  return {
+    id, name, obras, createdAt: new Date().toISOString(),
+    baseFixa, documentos, meta: null, lastUpdated: null,
+    todasRevisoes: {}, exportHistory: [], metas: {},
+  }
 }

@@ -8,7 +8,12 @@ import AvancoDisciplina from '@/components/dashboard/AvancoDisciplina'
 import BarrasEmpilhadas from '@/components/dashboard/BarrasEmpilhadas'
 import CurvaS from '@/components/dashboard/CurvaS'
 import ObrasSummary from '@/components/dashboard/ObrasSummary'
-import { CalendarDays, AlertCircle, Plus, MapPin } from 'lucide-react'
+import DocumentosRisco from '@/components/dashboard/DocumentosRisco'
+import ComparativoObras from '@/components/dashboard/ComparativoObras'
+import Responsaveis from '@/components/dashboard/Responsaveis'
+import PrevisaoConclusao from '@/components/dashboard/PrevisaoConclusao'
+import MetasDisciplina from '@/components/dashboard/MetasDisciplina'
+import { CalendarDays, AlertCircle, Plus, MapPin, Monitor } from 'lucide-react'
 import Link from 'next/link'
 
 export default function DashboardPage() {
@@ -37,7 +42,7 @@ export default function DashboardPage() {
     )
   }
 
-  const { meta, name, obras } = activeProject
+  const { meta, name, obras, baseFixa } = activeProject
   const obraAtiva = obras.find(o => o.codigo === activeObraCodigo)
 
   return (
@@ -75,6 +80,12 @@ export default function DashboardPage() {
               <AlertCircle size={11} /> Sem export — carregar dados
             </Link>
           )}
+          <Link
+            href="/apresentacao"
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-medium hover:bg-blue-500/15 transition-colors"
+          >
+            <Monitor size={11} /> Modo Apresentação
+          </Link>
         </div>
       </div>
 
@@ -89,13 +100,34 @@ export default function DashboardPage() {
       {/* Charts row 1 */}
       <div className="grid grid-cols-1 lg:grid-cols-5 gap-5">
         <div className="lg:col-span-2"><StatusDonut documentos={documentos} /></div>
-        <div className="lg:col-span-3"><AvancoDisciplina documentos={documentos} /></div>
+        <div className="lg:col-span-3">
+          <AvancoDisciplina documentos={documentos} metas={activeProject.metas ?? {}} />
+        </div>
       </div>
 
       {/* Charts row 2 */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
         <BarrasEmpilhadas documentos={documentos} />
-        <CurvaS documentos={documentos} />
+        <CurvaS documentos={documentos} baseFixa={baseFixa} />
+      </div>
+
+      {/* Documentos em Risco */}
+      <DocumentosRisco documentos={documentos} />
+
+      {/* Comparativo + Responsáveis */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <ComparativoObras documentos={documentos} obras={obras} />
+        <Responsaveis documentos={documentos} />
+      </div>
+
+      {/* Previsão + Metas */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <PrevisaoConclusao documentos={documentos} />
+        <MetasDisciplina
+          documentos={documentos}
+          metas={activeProject.metas ?? {}}
+          projectId={activeProject.id}
+        />
       </div>
     </div>
   )

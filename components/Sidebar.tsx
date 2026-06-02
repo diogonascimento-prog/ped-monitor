@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { LayoutDashboard, Table2, Upload, ChevronDown, Plus, Building2, Layers, MapPin } from 'lucide-react'
+import { LayoutDashboard, Table2, Upload, ChevronDown, Plus, Building2, Layers, MapPin, Monitor } from 'lucide-react'
 import { usePED } from '@/lib/store'
 import { useState } from 'react'
 
@@ -10,6 +10,7 @@ const nav = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/tabela', label: 'Documentos', icon: Table2 },
   { href: '/upload', label: 'Atualizar Export', icon: Upload },
+  { href: '/apresentacao', label: 'Apresentação', icon: Monitor },
 ]
 
 export default function Sidebar() {
@@ -50,7 +51,11 @@ export default function Sidebar() {
                 {activeProject?.name ?? 'Selecionar projeto'}
               </div>
               <div className="text-white/30 text-[10px]">
-                {activeProject ? `${activeProject.obras.length} obra${activeProject.obras.length !== 1 ? 's' : ''}` : ''}
+                {activeProject
+                  ? activeProject.meta?.dataImpressao
+                    ? `Export: ${activeProject.meta.dataImpressao}`
+                    : `${activeProject.obras.length} obra${activeProject.obras.length !== 1 ? 's' : ''}`
+                  : ''}
               </div>
             </div>
             <ChevronDown size={12} className={`text-white/30 shrink-0 transition-transform ${projOpen ? 'rotate-180' : ''}`} />
@@ -67,7 +72,9 @@ export default function Sidebar() {
                   <Building2 size={11} className="text-blue-400 shrink-0" />
                   <div className="min-w-0 flex-1">
                     <div className="text-white/80 text-xs font-medium truncate">{p.name}</div>
-                    <div className="text-white/30 text-[10px]">{p.obras.length} obras · {p.documentos.length} docs</div>
+                    <div className="text-white/30 text-[10px]">
+                      {p.meta?.dataImpressao ? p.meta.dataImpressao : `${p.obras.length} obras · ${p.documentos.length} docs`}
+                    </div>
                   </div>
                   {p.id === activeProject?.id && <div className="w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0" />}
                 </button>

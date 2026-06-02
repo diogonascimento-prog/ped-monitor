@@ -5,8 +5,9 @@ import {
   PEDContext, loadProjectsFromStorage, saveProjectsToStorage,
   loadActiveFromStorage, saveActiveToStorage, makeProject,
 } from '@/lib/store'
-import { Project, DocumentoMerged, ExportMeta, DocumentoBase, detectarObras } from '@/lib/types'
-import { mergeDocumentos } from '@/lib/calculations'
+import { Project, DocumentoMerged, ExportMeta, DocumentoBase, detectarObras, ExportHistoryEntry } from '@/lib/types'
+import { mergeDocumentos, calcularKPIs, isAprovado } from '@/lib/calculations'
+import { getAllRevisoes } from '@/lib/parsers'
 
 export default function PEDProvider({ children }: { children: ReactNode }) {
   const [projects, setProjects] = useState<Project[]>([])
@@ -16,10 +17,17 @@ export default function PEDProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const stored = loadProjectsFromStorage()
+    // Migrate old projects that lack new fields
+    const migrated = stored.map(p => ({
+      ...p,
+      todasRevisoes: p.todasRevisoes ?? {},
+      exportHistory: p.exportHistory ?? [],
+      metas: p.metas ?? {},
+    }))
     const activeId = loadActiveFromStorage()
-    setProjects(stored)
-    if (stored.length > 0)
-      setActiveProjectIdState(stored.find(p => p.id === activeId) ? activeId : stored[0].id)
+    setProjects(migrated)
+    if (migrated.length > 0)
+      setActiveProjectIdState(migrated.find(p => p.id === activeId) ? activeId : migrated[0].id)
     setHydrated(true)
   }, [])
 
@@ -36,6 +44,23 @@ export default function PEDProvider({ children }: { children: ReactNode }) {
 
   const updateProjectExport = useCallback((projectId: string, docs: DocumentoMerged[], meta: ExportMeta) => {
     setProjects(prev => {
+      const project = prev.find(p => p.id === projectId)
+      if (!project) return prev
+
+      // Collect all export docs from merged docs
+      const allExportDocs = docs.flatMap(d => d.export ? [d.export] : [])
+      const todasRevisoes = getAllRevisoes(allExportDocs)
+
+      const kpis = calcularKPIs(docs)
+      const historyEntry: ExportHistoryEntry = {
+        id: `hist_${Date.now()}`,
+        dataImport: new Date().toISOString(),
+        dataImpressao: meta.dataImpressao,
+        totalDocs: kpis.total,
+        aprovados: kpis.aprovados,
+        avanco: kpis.avancoGeral,
+      }
+
       const next = prev.map(p => p.id !== projectId ? p : {
         ...p,
         documentos: docs,
@@ -43,6 +68,8 @@ export default function PEDProvider({ children }: { children: ReactNode }) {
         lastUpdated: new Date().toISOString(),
         // re-detect obras from merged docs (export may have more obras than base fixa)
         obras: detectarObras(docs),
+        todasRevisoes,
+        exportHistory: [...(p.exportHistory ?? []), historyEntry],
       })
       saveProjectsToStorage(next)
       return next
@@ -80,6 +107,17 @@ export default function PEDProvider({ children }: { children: ReactNode }) {
     setActiveObraCodigo(null)
   }, [])
 
+  const updateMeta = useCallback((projectId: string, disciplina: string, meta: number) => {
+    setProjects(prev => {
+      const next = prev.map(p => p.id !== projectId ? p : {
+        ...p,
+        metas: { ...(p.metas ?? {}), [disciplina]: meta },
+      })
+      saveProjectsToStorage(next)
+      return next
+    })
+  }, [])
+
   if (!hydrated) return null
 
   return (
@@ -87,7 +125,7 @@ export default function PEDProvider({ children }: { children: ReactNode }) {
       projects, activeProjectId, activeProject,
       activeObraCodigo, setActiveObraCodigo,
       createProject, updateProjectExport, updateObraNome,
-      deleteProject, setActiveProject,
+      deleteProject, setActiveProject, updateMeta,
     }}>
       {children}
     </PEDContext.Provider>

@@ -1,15 +1,47 @@
 'use client'
 
 import {
-  AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer,
+  LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend,
 } from 'recharts'
-import { DocumentoMerged } from '@/lib/types'
-import { calcularCurvaS } from '@/lib/calculations'
+import { DocumentoBase, DocumentoMerged } from '@/lib/types'
+import { calcularCurvaS, calcularCurvaSPlanejada } from '@/lib/calculations'
 
-export default function CurvaS({ documentos }: { documentos: DocumentoMerged[] }) {
-  const data = calcularCurvaS(documentos)
+interface Props {
+  documentos: DocumentoMerged[]
+  baseFixa?: DocumentoBase[]
+}
 
-  if (data.length === 0) {
+export default function CurvaS({ documentos, baseFixa }: Props) {
+  const realData = calcularCurvaS(documentos)
+  const planejadoData = baseFixa ? calcularCurvaSPlanejada(baseFixa) : []
+
+  // Merge by mes key
+  const allKeys = new Set<string>()
+  const realMap = new Map<string, { mes: string; acumulado: number }>()
+  const planMap = new Map<string, { mes: string; acumulado: number }>()
+
+  for (const d of realData) {
+    allKeys.add(d.mesKey)
+    realMap.set(d.mesKey, d)
+  }
+  for (const d of planejadoData) {
+    allKeys.add(d.mesKey)
+    planMap.set(d.mesKey, d)
+  }
+
+  const sortedKeys = Array.from(allKeys).sort()
+  const merged = sortedKeys.map(key => {
+    const r = realMap.get(key)
+    const p = planMap.get(key)
+    const mes = r?.mes ?? p?.mes ?? key
+    return {
+      mes,
+      realizado: r?.acumulado ?? null,
+      planejado: p?.acumulado ?? null,
+    }
+  })
+
+  if (merged.length === 0) {
     return (
       <div className="rounded-xl border border-white/6 bg-[#0a1020] p-5 flex flex-col items-center justify-center h-64 gap-3">
         <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center">
@@ -21,7 +53,10 @@ export default function CurvaS({ documentos }: { documentos: DocumentoMerged[] }
     )
   }
 
-  const maxVal = data[data.length - 1]?.acumulado ?? 0
+  const maxVal = Math.max(
+    realData[realData.length - 1]?.acumulado ?? 0,
+    planejadoData[planejadoData.length - 1]?.acumulado ?? 0,
+  )
 
   return (
     <div className="rounded-xl border border-white/6 bg-[#0a1020] p-5">
@@ -31,12 +66,14 @@ export default function CurvaS({ documentos }: { documentos: DocumentoMerged[] }
           <p className="text-white/30 text-xs mt-0.5">Acumulado de documentos aprovados/mês</p>
         </div>
         <div className="text-right">
-          <div className="text-2xl font-bold text-blue-400 tabular-nums">{maxVal}</div>
+          <div className="text-2xl font-bold text-blue-400 tabular-nums">
+            {realData[realData.length - 1]?.acumulado ?? 0}
+          </div>
           <div className="text-white/25 text-[10px]">total acumulado</div>
         </div>
       </div>
       <ResponsiveContainer width="100%" height={220}>
-        <AreaChart data={data} margin={{ left: -20 }}>
+        <LineChart data={merged} margin={{ left: -20 }}>
           <defs>
             <linearGradient id="gradBlue" x1="0" y1="0" x2="0" y2="1">
               <stop offset="5%" stopColor="#3B82F6" stopOpacity={0.25} />
@@ -61,26 +98,31 @@ export default function CurvaS({ documentos }: { documentos: DocumentoMerged[] }
             itemStyle={{ color: '#94a3b8' }}
             labelStyle={{ color: '#f1f5f9' }}
           />
-          <Area
+          <Legend
+            wrapperStyle={{ fontSize: 11, color: 'rgba(255,255,255,0.35)', paddingTop: 8 }}
+          />
+          <Line
             type="monotone"
-            dataKey="acumulado"
+            dataKey="realizado"
             stroke="#3B82F6"
             strokeWidth={2}
-            fill="url(#gradBlue)"
-            name="Acumulado"
+            name="Realizado"
             dot={false}
+            connectNulls={false}
           />
-          <Area
-            type="monotone"
-            dataKey="count"
-            stroke="#10B981"
-            strokeWidth={1.5}
-            fill="none"
-            strokeDasharray="4 2"
-            name="No mês"
-            dot={false}
-          />
-        </AreaChart>
+          {planejadoData.length > 0 && (
+            <Line
+              type="monotone"
+              dataKey="planejado"
+              stroke="#F59E0B"
+              strokeWidth={1.5}
+              strokeDasharray="5 3"
+              name="Planejado"
+              dot={false}
+              connectNulls={false}
+            />
+          )}
+        </LineChart>
       </ResponsiveContainer>
     </div>
   )

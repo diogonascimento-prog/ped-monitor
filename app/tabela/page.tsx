@@ -36,7 +36,10 @@ export default function TabelaPage() {
         <h1 className="text-white text-2xl font-bold tracking-tight">Documentos</h1>
         <p className="text-white/35 text-sm mt-0.5">{documentos.length} documentos</p>
       </div>
-      <TabelaPED documentos={documentos} />
+      <TabelaPED
+        documentos={documentos}
+        todasRevisoes={activeProject.todasRevisoes ?? {}}
+      />
     </div>
   )
 }

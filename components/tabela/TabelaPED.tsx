@@ -1,16 +1,22 @@
 'use client'
 
 import { useState, useMemo } from 'react'
-import { DocumentoMerged, StatusFinal, ALL_STATUS, STATUS_BG } from '@/lib/types'
+import { DocumentoMerged, DocumentoExport, StatusFinal, ALL_STATUS, STATUS_BG } from '@/lib/types'
 import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
-import { ChevronLeft, ChevronRight, Download, AlertTriangle, Search } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Download, AlertTriangle, Search, FileSpreadsheet } from 'lucide-react'
+import * as XLSX from 'xlsx'
+import DocumentoDrawer from './DocumentoDrawer'
 
 const PAGE_SIZE = 50
 
 interface Props {
   documentos: DocumentoMerged[]
+  todasRevisoes?: Record<string, DocumentoExport[]>
 }
+
+type SortKey = 'codigoEngie' | 'disciplina' | 'versao' | 'statusFinal' | 'dataPrevista' | 'dataAlteracao'
+type SortDir = 'asc' | 'desc'
 
 function FilterPill<T extends string>({
   options, selected, onChange, label, getLabel,
@@ -65,12 +71,66 @@ function exportCSV(docs: DocumentoMerged[]) {
   URL.revokeObjectURL(url)
 }
 
-export default function TabelaPED({ documentos }: Props) {
+function exportExcel(docs: DocumentoMerged[]) {
+  const rows = docs.map(d => ({
+    'Código ENGIE': d.codigoEngie,
+    'Obra': d.obraCodigo,
+    'Título': d.export?.titulo || d.descricao,
+    'Disciplina': d.disciplina,
+    'Versão': d.export?.versao || '',
+    'Status': d.statusFinal,
+    'Etapa': d.export?.etapa || '',
+    'Situação': d.export?.situacao || '',
+    'Data Previsão': d.dataPrevista,
+    'Data Alteração': d.export?.dataAlteracao || '',
+    'Em Atraso': d.emAtraso ? 'Sim' : 'Não',
+  }))
+  const ws = XLSX.utils.json_to_sheet(rows)
+  const wb = XLSX.utils.book_new()
+  XLSX.utils.book_append_sheet(wb, ws, 'Documentos')
+  XLSX.writeFile(wb, 'ped_documentos.xlsx')
+}
+
+function getSemaforoClass(doc: DocumentoMerged): string {
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0)
+  if (doc.statusFinal === 'Aprovado' || doc.statusFinal === 'Liberado' || doc.statusFinal === 'Aprovado c/ Coment.') {
+    return 'bg-emerald-400'
+  }
+  if (doc.statusFinal === 'Em Análise') return 'bg-blue-400'
+  if (!doc.dataPrevista) return 'bg-gray-600'
+
+  let dp: Date
+  const isoMatch = doc.dataPrevista.match(/^(\d{4})-(\d{2})-(\d{2})$/)
+  const brMatch = doc.dataPrevista.match(/^(\d{2})\/(\d{2})\/(\d{4})$/)
+  if (isoMatch) dp = new Date(doc.dataPrevista)
+  else if (brMatch) dp = new Date(`${brMatch[3]}-${brMatch[2]}-${brMatch[1]}`)
+  else return 'bg-gray-600'
+  dp.setHours(0, 0, 0, 0)
+
+  const diff = Math.ceil((dp.getTime() - hoje.getTime()) / (1000 * 60 * 60 * 24))
+  if (diff < 0) return 'bg-red-500'
+  if (diff <= 15) return 'bg-amber-400'
+  return 'bg-gray-400'
+}
+
+const SORT_HEADERS: { key: SortKey; label: string }[] = [
+  { key: 'codigoEngie', label: 'Código ENGIE' },
+  { key: 'disciplina', label: 'Disciplina' },
+  { key: 'versao', label: 'Rev.' },
+  { key: 'statusFinal', label: 'Status' },
+  { key: 'dataPrevista', label: 'Previsão' },
+  { key: 'dataAlteracao', label: 'Alteração' },
+]
+
+export default function TabelaPED({ documentos, todasRevisoes = {} }: Props) {
   const [busca, setBusca] = useState('')
   const [disciplinas, setDisciplinas] = useState<string[]>([])
   const [obras, setObras] = useState<string[]>([])
   const [statusFiltro, setStatusFiltro] = useState<StatusFinal[]>([])
   const [pagina, setPagina] = useState(1)
+  const [sortKey, setSortKey] = useState<SortKey | null>(null)
+  const [sortDir, setSortDir] = useState<SortDir>('asc')
+  const [selectedDoc, setSelectedDoc] = useState<DocumentoMerged | null>(null)
 
   const disciplinasUnicas = useMemo(() =>
     Array.from(new Set(documentos.map(d => d.disciplina))).sort(), [documentos])
@@ -78,21 +138,63 @@ export default function TabelaPED({ documentos }: Props) {
   const obrasUnicas = useMemo(() =>
     Array.from(new Set(documentos.map(d => d.obraCodigo))).filter(Boolean).sort(), [documentos])
 
-  const filtrados = useMemo(() => documentos.filter(d => {
-    if (disciplinas.length > 0 && !disciplinas.includes(d.disciplina)) return false
-    if (obras.length > 0 && !obras.includes(d.obraCodigo)) return false
-    if (statusFiltro.length > 0 && !statusFiltro.includes(d.statusFinal)) return false
-    if (busca) {
-      const q = busca.toLowerCase()
-      const titulo = (d.export?.titulo || d.descricao).toLowerCase()
-      if (!d.codigoEngie.toLowerCase().includes(q) && !titulo.includes(q) && !d.obraCodigo.toLowerCase().includes(q)) return false
+  function handleSort(key: SortKey) {
+    if (sortKey === key) {
+      setSortDir(d => d === 'asc' ? 'desc' : 'asc')
+    } else {
+      setSortKey(key)
+      setSortDir('asc')
     }
-    return true
-  }), [documentos, disciplinas, obras, statusFiltro, busca])
+    setPagina(1)
+  }
+
+  const filtrados = useMemo(() => {
+    let list = documentos.filter(d => {
+      if (disciplinas.length > 0 && !disciplinas.includes(d.disciplina)) return false
+      if (obras.length > 0 && !obras.includes(d.obraCodigo)) return false
+      if (statusFiltro.length > 0 && !statusFiltro.includes(d.statusFinal)) return false
+      if (busca) {
+        const q = busca.toLowerCase()
+        const titulo = (d.export?.titulo || d.descricao).toLowerCase()
+        if (!d.codigoEngie.toLowerCase().includes(q) && !titulo.includes(q) && !d.obraCodigo.toLowerCase().includes(q)) return false
+      }
+      return true
+    })
+
+    if (sortKey) {
+      list = [...list].sort((a, b) => {
+        let va = '', vb = ''
+        if (sortKey === 'codigoEngie') { va = a.codigoEngie; vb = b.codigoEngie }
+        else if (sortKey === 'disciplina') { va = a.disciplina; vb = b.disciplina }
+        else if (sortKey === 'versao') { va = a.export?.versao ?? ''; vb = b.export?.versao ?? '' }
+        else if (sortKey === 'statusFinal') { va = a.statusFinal; vb = b.statusFinal }
+        else if (sortKey === 'dataPrevista') { va = a.dataPrevista; vb = b.dataPrevista }
+        else if (sortKey === 'dataAlteracao') { va = a.export?.dataAlteracao ?? ''; vb = b.export?.dataAlteracao ?? '' }
+        const cmp = va.localeCompare(vb, 'pt-BR')
+        return sortDir === 'asc' ? cmp : -cmp
+      })
+    }
+
+    return list
+  }, [documentos, disciplinas, obras, statusFiltro, busca, sortKey, sortDir])
 
   const totalPaginas = Math.ceil(filtrados.length / PAGE_SIZE)
   const pageDocs = filtrados.slice((pagina - 1) * PAGE_SIZE, pagina * PAGE_SIZE)
   const reset = () => setPagina(1)
+
+  const sortIndicator = (key: SortKey) => {
+    if (sortKey !== key) return <span className="text-white/15 text-[8px] ml-0.5">▲▼</span>
+    return <span className="text-blue-400 text-[8px] ml-0.5">{sortDir === 'asc' ? '▲' : '▼'}</span>
+  }
+
+  const allHeaders = [
+    { key: null, label: '●' },
+    ...SORT_HEADERS.slice(0, 2), // Código ENGIE, Disciplina
+    { key: null, label: 'Obra' },
+    { key: null, label: 'Título' },
+    ...SORT_HEADERS.slice(2), // Rev., Status, Previsão, Alteração
+    { key: null, label: 'Etapa' },
+  ]
 
   return (
     <div className="space-y-4">
@@ -114,6 +216,13 @@ export default function TabelaPED({ documentos }: Props) {
             className="h-9 border-white/10 bg-white/4 text-white/50 hover:bg-white/8 hover:text-white/80 gap-2 text-xs"
           >
             <Download size={13} /> CSV ({filtrados.length})
+          </Button>
+          <Button
+            variant="outline" size="sm"
+            onClick={() => exportExcel(filtrados)}
+            className="h-9 border-white/10 bg-white/4 text-white/50 hover:bg-white/8 hover:text-white/80 gap-2 text-xs"
+          >
+            <FileSpreadsheet size={13} /> Excel
           </Button>
         </div>
 
@@ -137,16 +246,69 @@ export default function TabelaPED({ documentos }: Props) {
           <table className="w-full">
             <thead>
               <tr className="border-b border-white/6">
-                {['Código ENGIE', 'Obra', 'Título', 'Disciplina', 'Rev.', 'Status', 'Etapa', 'Previsão', 'Alteração'].map(h => (
-                  <th key={h} className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap">
-                    {h}
-                  </th>
-                ))}
+                {/* Semaforo */}
+                <th className="px-3 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider w-8">●</th>
+                {/* Sortable: Código ENGIE */}
+                <th
+                  className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap cursor-pointer hover:text-white/50 select-none"
+                  onClick={() => handleSort('codigoEngie')}
+                >
+                  Código ENGIE {sortIndicator('codigoEngie')}
+                </th>
+                {/* Obra - not sortable */}
+                <th className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap">Obra</th>
+                {/* Título - not sortable */}
+                <th className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider">Título</th>
+                {/* Sortable: Disciplina */}
+                <th
+                  className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap cursor-pointer hover:text-white/50 select-none"
+                  onClick={() => handleSort('disciplina')}
+                >
+                  Disciplina {sortIndicator('disciplina')}
+                </th>
+                {/* Sortable: Rev */}
+                <th
+                  className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap cursor-pointer hover:text-white/50 select-none"
+                  onClick={() => handleSort('versao')}
+                >
+                  Rev. {sortIndicator('versao')}
+                </th>
+                {/* Sortable: Status */}
+                <th
+                  className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap cursor-pointer hover:text-white/50 select-none"
+                  onClick={() => handleSort('statusFinal')}
+                >
+                  Status {sortIndicator('statusFinal')}
+                </th>
+                {/* Etapa - not sortable */}
+                <th className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider">Etapa</th>
+                {/* Sortable: Previsão */}
+                <th
+                  className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap cursor-pointer hover:text-white/50 select-none"
+                  onClick={() => handleSort('dataPrevista')}
+                >
+                  Previsão {sortIndicator('dataPrevista')}
+                </th>
+                {/* Sortable: Alteração */}
+                <th
+                  className="px-4 py-3 text-left text-[10px] font-semibold text-white/25 uppercase tracking-wider whitespace-nowrap cursor-pointer hover:text-white/50 select-none"
+                  onClick={() => handleSort('dataAlteracao')}
+                >
+                  Alteração {sortIndicator('dataAlteracao')}
+                </th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/4">
               {pageDocs.map(doc => (
-                <tr key={doc.codigoEngie} className={`hover:bg-white/2 transition-colors ${doc.emAtraso ? 'bg-red-500/3' : ''}`}>
+                <tr
+                  key={doc.codigoEngie}
+                  className={`hover:bg-white/3 transition-colors cursor-pointer ${doc.emAtraso ? 'bg-red-500/3' : ''}`}
+                  onClick={() => setSelectedDoc(doc)}
+                >
+                  {/* Semaforo dot */}
+                  <td className="px-3 py-3">
+                    <div className={`w-2 h-2 rounded-full ${getSemaforoClass(doc)}`} />
+                  </td>
                   <td className="px-4 py-3 whitespace-nowrap">
                     <span className="font-mono text-[11px] bg-blue-500/10 text-blue-300/80 px-2 py-1 rounded-md border border-blue-500/15">
                       {doc.codigoEngie}
@@ -189,7 +351,7 @@ export default function TabelaPED({ documentos }: Props) {
               ))}
               {pageDocs.length === 0 && (
                 <tr>
-                  <td colSpan={9} className="px-4 py-12 text-center text-white/25 text-sm">
+                  <td colSpan={10} className="px-4 py-12 text-center text-white/25 text-sm">
                     Nenhum documento encontrado.
                   </td>
                 </tr>
@@ -213,6 +375,12 @@ export default function TabelaPED({ documentos }: Props) {
           </div>
         </div>
       </div>
+
+      <DocumentoDrawer
+        doc={selectedDoc}
+        todasRevisoes={todasRevisoes}
+        onClose={() => setSelectedDoc(null)}
+      />
     </div>
   )
 }
