@@ -4,12 +4,14 @@ import { createContext, useContext } from 'react'
 import { Project, DocumentoMerged, ExportMeta, DocumentoBase, Obra, detectarObras } from './types'
 import { mergeDocumentos } from './calculations'
 
+export type SyncStatus = 'idle' | 'syncing' | 'ok' | 'error'
+
 export interface PEDStore {
   projects: Project[]
   activeProjectId: string | null
   activeProject: Project | null
-  // obra filter (dentro do projeto ativo, null = todas)
   activeObraCodigo: string | null
+  syncStatus: SyncStatus
   setActiveObraCodigo: (code: string | null) => void
   createProject: (name: string, baseFixa: DocumentoBase[]) => Project
   updateProjectExport: (projectId: string, docs: DocumentoMerged[], meta: ExportMeta) => void
@@ -24,6 +26,7 @@ export const PEDContext = createContext<PEDStore>({
   activeProjectId: null,
   activeProject: null,
   activeObraCodigo: null,
+  syncStatus: 'idle',
   setActiveObraCodigo: () => {},
   createProject: () => ({} as Project),
   updateProjectExport: () => {},

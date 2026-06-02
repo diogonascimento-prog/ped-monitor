@@ -3,8 +3,25 @@
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { LayoutDashboard, Table2, Upload, ChevronDown, Plus, Building2, Layers, MapPin, Monitor } from 'lucide-react'
-import { usePED } from '@/lib/store'
+import { usePED, SyncStatus } from '@/lib/store'
 import { useState } from 'react'
+
+function SyncIndicator() {
+  const { syncStatus } = usePED()
+  const map: Record<SyncStatus, { dot: string; label: string }> = {
+    idle:    { dot: 'bg-white/20', label: 'Local' },
+    syncing: { dot: 'bg-amber-400 animate-pulse', label: 'Sincronizando...' },
+    ok:      { dot: 'bg-emerald-400', label: 'Salvo na nuvem' },
+    error:   { dot: 'bg-red-400', label: 'Erro ao salvar' },
+  }
+  const { dot, label } = map[syncStatus]
+  return (
+    <div className="flex items-center gap-2">
+      <div className={`w-1.5 h-1.5 rounded-full shrink-0 ${dot}`} />
+      <span className="text-white/25 text-[10px]">{label}</span>
+    </div>
+  )
+}
 
 const nav = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
@@ -166,7 +183,8 @@ export default function Sidebar() {
         </Link>
       </nav>
 
-      <div className="px-5 py-4 border-t border-white/5 shrink-0">
+      <div className="px-5 py-4 border-t border-white/5 shrink-0 space-y-2">
+        <SyncIndicator />
         <div className="text-white/20 text-[10px] font-medium uppercase tracking-wider">ENGIE / ENGETECNICA</div>
       </div>
     </aside>
