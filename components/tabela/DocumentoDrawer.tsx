@@ -127,7 +127,7 @@ export default function DocumentoDrawer({ doc, todasRevisoes, onClose }: Props) 
                 <table className="w-full text-xs">
                   <thead>
                     <tr className="border-b border-white/6 bg-white/3">
-                      {['Versão', 'Etapa', 'Situação', 'Data Alt.', 'Responsável'].map(h => (
+                      {['Versão', 'Etapa', 'Situação', 'Data Alt.', 'Responsável', 'Tarefas'].map(h => (
                         <th key={h} className="px-3 py-2 text-left text-[10px] text-white/25 font-semibold uppercase tracking-wider">
                           {h}
                         </th>
@@ -139,11 +139,18 @@ export default function DocumentoDrawer({ doc, todasRevisoes, onClose }: Props) 
                       const isCurrent = rev.versao === doc.export?.versao
                       return (
                         <tr key={i} className={isCurrent ? 'bg-blue-500/10' : 'hover:bg-white/2'}>
-                          <td className="px-3 py-2 font-mono text-white/70 font-semibold">{rev.versao}</td>
-                          <td className="px-3 py-2 text-white/45">{rev.etapa || '—'}</td>
-                          <td className="px-3 py-2 text-white/45">{rev.situacao || '—'}</td>
+                          <td className="px-3 py-2 font-mono text-white/70 font-semibold whitespace-nowrap">{rev.versao}</td>
+                          <td className="px-3 py-2 text-white/45 whitespace-nowrap">{rev.etapa || '—'}</td>
+                          <td className="px-3 py-2 text-white/45 whitespace-nowrap">{rev.situacao || '—'}</td>
                           <td className="px-3 py-2 text-white/35 whitespace-nowrap">{rev.dataAlteracao?.split(' - ')[0] || '—'}</td>
-                          <td className="px-3 py-2 text-white/35 truncate max-w-[100px]" title={rev.responsavel}>{rev.responsavel || '—'}</td>
+                          <td className="px-3 py-2 text-white/35 whitespace-nowrap truncate max-w-[80px]" title={rev.responsavel}>{rev.responsavel || '—'}</td>
+                          <td className="px-3 py-2 max-w-[180px]">
+                            {rev.tarefas ? (
+                              <span className="text-white/35 text-[10px] leading-relaxed line-clamp-2" title={rev.tarefas}>
+                                {rev.tarefas}
+                              </span>
+                            ) : <span className="text-white/15">—</span>}
+                          </td>
                         </tr>
                       )
                     })}
